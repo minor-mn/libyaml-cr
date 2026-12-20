@@ -1,0 +1,27 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
++MAP style=1 implicit=1 @4:1:0-4:1:0
+=VAL style=1 pi=1 qi=0 value=[nested sequences] @4:1:0-20:1:16
++SEQ style=1 implicit=1 @22:2:0-23:2:1
++SEQ style=1 implicit=1 @24:2:2-24:2:2
++SEQ style=1 implicit=1 @26:2:4-26:2:4
++SEQ style=2 implicit=1 @28:2:6-29:2:7
+-SEQ @29:2:7-30:2:8
+-SEQ @31:3:0-31:3:0
+-SEQ @31:3:0-31:3:0
++SEQ style=1 implicit=1 @33:3:2-33:3:2
++SEQ style=1 implicit=1 @35:3:4-35:3:4
++MAP style=2 implicit=1 @37:3:6-38:3:7
+-MAP @38:3:7-39:3:8
+-SEQ @40:4:0-40:4:0
+-SEQ @40:4:0-40:4:0
+-SEQ @40:4:0-40:4:0
+=VAL style=1 pi=1 qi=0 value=[key1] @40:4:0-44:4:4
++SEQ style=2 implicit=1 @46:4:6-47:4:7
+-SEQ @47:4:7-48:4:8
+=VAL style=1 pi=1 qi=0 value=[key2] @49:5:0-53:5:4
++MAP style=2 implicit=1 @55:5:6-56:5:7
+-MAP @56:5:7-57:5:8
+-MAP @58:6:0-58:6:0
+-DOC implicit=1 @58:6:0-58:6:0
+-STR @58:6:0-58:6:0

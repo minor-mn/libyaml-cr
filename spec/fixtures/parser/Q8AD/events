@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
+=VAL style=3 pi=0 qi=1 value=[folded to a space,\nto a line feed, or \x09 \x09non-content] @4:1:0-65:5:16
+-DOC implicit=1 @66:6:0-66:6:0
+-STR @66:6:0-66:6:0

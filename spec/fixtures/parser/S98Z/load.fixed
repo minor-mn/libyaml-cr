@@ -1,0 +1,1 @@
+ERROR type=3 problem=[found a leading empty line with more spaces than the first non-empty line] pmark=32:4:1 context=[while scanning a block scalar] cmark=20:0:20

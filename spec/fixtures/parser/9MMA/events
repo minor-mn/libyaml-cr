@@ -1,0 +1,2 @@
++STR enc=1 @0:0:0-0:0:0
+ERROR type=4 problem=[did not find expected <document start>] pmark=10:1:0

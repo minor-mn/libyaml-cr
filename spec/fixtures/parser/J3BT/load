@@ -1,0 +1,10 @@
+DOC si=1 ei=1 @18:1:0-96:6:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3,4:5, @18:1:0-96:6:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[quoted] @18:1:0-24:1:6
+  3 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[Quoted \x09] @26:1:8-36:1:18
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[block] @37:2:0-42:2:5
+  5 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[void main() {\n\x09printf("Hello, world!\\n");\n}\n] @44:2:7-96:6:0
+quoted: "Quoted \t"
+block: "void main() {\n\tprintf(\"Hello, world!\\n\");\n}\n"
+<<<
+END

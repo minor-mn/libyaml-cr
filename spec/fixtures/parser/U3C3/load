@@ -1,0 +1,6 @@
+DOC si=0 ei=1 handle=[!yaml!] prefix=[tag:yaml.org,2002:] @0:0:0-51:3:0
+  1 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[foo] @35:2:0-50:2:15
+%TAG !yaml! tag:yaml.org,2002:
+--- "foo"
+<<<
+END

@@ -1,0 +1,5 @@
+DOC si=1 ei=1 @0:0:0-26:6:0
+  1 SCALAR style=5 tag=[tag:yaml.org,2002:str] value=[foo \n\n\x09 bar\n\nbaz\n] @0:0:0-26:6:0
+"foo \n\n\t bar\n\nbaz\n"
+<<<
+END

@@ -1,0 +1,17 @@
+DOC si=0 ei=1 @0:0:0-55:4:0
+  1 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=2,7, @4:1:0-55:4:0
+  2 MAP style=2 tag=[tag:yaml.org,2002:map] pairs=3:4,5:6, @6:1:2-28:1:24
+  3 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[single line] @8:1:4-21:1:17
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[] @21:1:17-21:1:17
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[a] @23:1:19-24:1:20
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[b] @26:1:22-27:1:23
+  7 MAP style=2 tag=[tag:yaml.org,2002:map] pairs=8:9,10:11, @31:2:2-54:3:14
+  8 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[multi line] @33:2:4-47:3:7
+  9 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[] @47:3:7-47:3:7
+  10 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[a] @49:3:9-50:3:10
+  11 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[b] @52:3:12-53:3:13
+---
+- {"single line": '', a: b}
+- {"multi line": '', a: b}
+<<<
+END

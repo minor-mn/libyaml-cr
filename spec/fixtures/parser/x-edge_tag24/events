@@ -1,0 +1,2 @@
++STR enc=1 @0:0:0-0:0:0
+ERROR type=3 problem=[did not find expected whitespace or line break] pmark=1:0:1 context=[while scanning a tag] cmark=0:0:0

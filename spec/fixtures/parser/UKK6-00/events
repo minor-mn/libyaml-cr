@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++SEQ style=1 implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @2:0:2-2:0:2
+ERROR type=4 problem=[did not find expected key] pmark=2:0:2 context=[while parsing a block mapping] cmark=2:0:2

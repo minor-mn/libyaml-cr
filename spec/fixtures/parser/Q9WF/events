@@ -1,0 +1,18 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
++MAP style=2 implicit=1 @0:0:0-1:0:1
+=VAL style=1 pi=1 qi=0 value=[first] @2:0:2-7:0:7
+=VAL style=1 pi=1 qi=0 value=[Sammy] @9:0:9-14:0:14
+=VAL style=1 pi=1 qi=0 value=[last] @16:0:16-20:0:20
+=VAL style=1 pi=1 qi=0 value=[Sosa] @22:0:22-26:0:26
+-MAP @27:0:27-28:0:28
++MAP style=1 implicit=1 @46:2:2-46:2:2
+=VAL style=1 pi=1 qi=0 value=[hr] @46:2:2-48:2:4
+=VAL style=1 pi=1 qi=0 value=[65] @68:3:5-70:3:7
+=VAL style=1 pi=1 qi=0 value=[avg] @73:4:2-76:4:5
+=VAL style=1 pi=1 qi=0 value=[0.278] @91:5:3-96:5:8
+-MAP @97:6:0-97:6:0
+-MAP @97:6:0-97:6:0
+-DOC implicit=1 @97:6:0-97:6:0
+-STR @97:6:0-97:6:0

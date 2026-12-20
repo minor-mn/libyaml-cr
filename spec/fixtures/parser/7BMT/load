@@ -1,0 +1,41 @@
+DOC si=0 ei=1 @0:0:0-186:15:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3,6:7,10:11,14:15,18:19,22:23,24:25, @4:1:0-186:15:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[top1] @4:1:0-8:1:4
+  3 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=4:5, @10:1:6-33:3:0
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[key1] @19:2:2-27:2:10
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[one] @29:2:12-32:2:15
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[top2] @33:3:0-37:3:4
+  7 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=8:9, @39:3:6-68:5:0
+  8 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[key2] @58:4:2-62:4:6
+  9 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[two] @64:4:8-67:4:11
+  10 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[top3] @68:5:0-72:5:4
+  11 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=12:13, @76:6:2-92:7:0
+  12 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[key3] @76:6:2-84:6:10
+  13 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[three] @86:6:12-91:6:17
+  14 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[top4] @92:7:0-96:7:4
+  15 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=16:17, @98:7:6-122:9:0
+  16 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[key4] @107:8:2-115:8:10
+  17 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[four] @117:8:12-121:8:16
+  18 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[top5] @122:9:0-126:9:4
+  19 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=20:21, @128:9:6-148:11:0
+  20 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[key5] @137:10:2-141:10:6
+  21 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[five] @143:10:8-147:10:12
+  22 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[top6] @148:11:0-152:11:4
+  23 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[six] @154:11:6-165:12:5
+  24 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[top7] @166:13:0-170:13:4
+  25 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[seven] @174:14:2-185:14:13
+---
+top1:
+  key1: one
+top2:
+  key2: two
+top3:
+  key3: three
+top4:
+  key4: four
+top5:
+  key5: five
+top6: six
+top7: seven
+<<<
+END

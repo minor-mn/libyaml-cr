@@ -1,0 +1,7 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++SEQ style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=4 pi=0 qi=1 value=[\n\n] @2:0:2-7:3:0
+-SEQ @7:3:0-7:3:0
+-DOC implicit=1 @7:3:0-7:3:0
+-STR @7:3:0-7:3:0

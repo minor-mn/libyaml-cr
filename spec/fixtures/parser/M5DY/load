@@ -1,0 +1,21 @@
+DOC si=1 ei=1 @0:0:0-142:9:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:5,7:10, @0:0:0-142:9:0
+  2 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=3,4, @2:0:2-36:2:0
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Detroit Tigers] @4:0:4-18:0:18
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Chicago cubs] @23:1:4-35:1:16
+  5 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=6, @40:3:2-54:5:0
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[2001-07-23] @42:3:4-52:3:14
+  7 SEQ style=2 tag=[tag:yaml.org,2002:seq] items=8,9, @56:5:2-96:6:20
+  8 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[New York Yankees] @58:5:4-74:5:20
+  9 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Atlanta Braves] @80:6:4-94:6:18
+  10 SEQ style=2 tag=[tag:yaml.org,2002:seq] items=11,12,13, @99:7:2-141:8:16
+  11 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[2001-07-02] @101:7:4-111:7:14
+  12 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[2001-08-12] @113:7:16-123:7:26
+  13 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[2001-08-14] @129:8:4-139:8:14
+? - Detroit Tigers
+  - Chicago cubs
+: - 2001-07-23
+? [New York Yankees, Atlanta Braves]
+: [2001-07-02, 2001-08-12, 2001-08-14]
+<<<
+END

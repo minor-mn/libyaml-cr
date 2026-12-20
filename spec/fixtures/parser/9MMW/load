@@ -1,0 +1,21 @@
+DOC si=1 ei=1 @0:0:0-77:3:0
+  1 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=2,6,10, @0:0:0-77:3:0
+  2 SEQ style=2 tag=[tag:yaml.org,2002:seq] items=3, @2:0:2-21:0:21
+  3 MAP style=2 tag=[tag:yaml.org,2002:map] pairs=4:5, @4:0:4-20:0:20
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[YAML] @4:0:4-8:0:8
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[separate] @11:0:11-19:0:19
+  6 SEQ style=2 tag=[tag:yaml.org,2002:seq] items=7, @24:1:2-48:1:26
+  7 MAP style=2 tag=[tag:yaml.org,2002:map] pairs=8:9, @26:1:4-47:1:25
+  8 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[JSON like] @26:1:4-37:1:15
+  9 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[adjacent] @38:1:16-46:1:24
+  10 SEQ style=2 tag=[tag:yaml.org,2002:seq] items=11, @51:2:2-76:2:27
+  11 MAP style=2 tag=[tag:yaml.org,2002:map] pairs=12:15, @53:2:4-75:2:26
+  12 MAP style=2 tag=[tag:yaml.org,2002:map] pairs=13:14, @53:2:4-65:2:16
+  13 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[JSON] @54:2:5-58:2:9
+  14 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[like] @60:2:11-64:2:15
+  15 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[adjacent] @66:2:17-74:2:25
+- [{YAML: separate}]
+- [{"JSON like": adjacent}]
+- [{? {JSON: like} : adjacent}]
+<<<
+END

@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[a %YAML 1.1] @0:0:0-11:1:9
+-DOC implicit=1 @12:2:0-12:2:0
+-STR @12:2:0-12:2:0

@@ -1,0 +1,12 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[canonical] @0:0:0-9:0:9
+=VAL style=3 pi=0 qi=0 tag=[tag:yaml.org,2002:binary] value=[R0lGODlhDAAMAIQAAP//9/X17unp5WZmZgAAAOfn515eXvPz7Y6OjuDg4J+fn5OTk6enp56enmlpaWNjY6Ojo4SEhP/++f/++f/++f/++f/++f/++f/++f/++f/++f/++f/++f/++f/++f/++SH+Dk1hZGUgd2l0aCBHSU1QACwAAAAADAAMAAAFLCAgjoEwnuNAFOhpEMTRiggcz4BNJHrv/zCFcLiwMWYNG84BwwEeECcgggoBADs=] @11:0:11-282:4:64
+=VAL style=1 pi=1 qi=0 value=[generic] @283:5:0-290:5:7
+=VAL style=4 pi=0 qi=0 tag=[tag:yaml.org,2002:binary] value=[R0lGODlhDAAMAIQAAP//9/X17unp5WZmZgAAAOfn515eXvPz7Y6OjuDg4J+fn5\nOTk6enp56enmlpaWNjY6Ojo4SEhP/++f/++f/++f/++f/++f/++f/++f/++f/+\n+f/++f/++f/++f/++f/++SH+Dk1hZGUgd2l0aCBHSU1QACwAAAAADAAMAAAFLC\nAgjoEwnuNAFOhpEMTRiggcz4BNJHrv/zCFcLiwMWYNG84BwwEeECcgggoBADs=\n] @292:5:9-559:10:0
+=VAL style=1 pi=1 qi=0 value=[description] @559:10:0-570:10:11
+=VAL style=1 pi=1 qi=0 value=[The binary value above is a tiny arrow encoded as a gif image.] @573:11:1-635:11:63
+-MAP @636:12:0-636:12:0
+-DOC implicit=1 @636:12:0-636:12:0
+-STR @636:12:0-636:12:0

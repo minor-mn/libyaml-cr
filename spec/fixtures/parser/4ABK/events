@@ -1,0 +1,8 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=2 implicit=1 @0:0:0-1:0:1
+=VAL style=1 pi=1 qi=0 value=[unquoted] @2:1:0-10:1:8
+=VAL style=3 pi=0 qi=1 value=[separate] @13:1:11-23:1:21
+=VAL style=1 pi=1 qi=0 value=[http://foo.com] @25:2:0-39:2:14
+=VAL style=1 pi=1 qi=0 value=[] @39:2:14-39:2:14
+ERROR type=3 problem=[found unexpected ':'] pmark=54:3:13 context=[while scanning a plain scalar] cmark=41:3:0

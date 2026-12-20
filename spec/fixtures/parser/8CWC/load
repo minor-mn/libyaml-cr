@@ -1,0 +1,8 @@
+DOC si=0 ei=1 @0:0:0-38:2:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3, @4:1:0-38:2:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[key ends with two colons::] @4:1:0-30:1:26
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[value] @32:1:28-37:1:33
+---
+'key ends with two colons::': value
+<<<
+END

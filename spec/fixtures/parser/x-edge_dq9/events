@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
+=VAL style=3 pi=0 qi=1 value=[a\nb cd] @0:0:0-20:4:4
+-DOC implicit=1 @21:5:0-21:5:0
+-STR @21:5:0-21:5:0

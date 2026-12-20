@@ -1,0 +1,9 @@
+DOC si=1 ei=1 @0:0:0-19:3:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3,4:2, @0:0:0-19:3:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[a] @2:0:2-6:0:6
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[b] @9:1:2-13:1:6
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[] @14:2:0-14:2:0
+&id001 a: b
+'': *id001
+<<<
+END

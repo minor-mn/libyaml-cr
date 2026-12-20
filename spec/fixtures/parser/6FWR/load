@@ -1,0 +1,6 @@
+DOC si=0 ei=0 @0:0:0-19:4:3
+  1 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[ab\n\n \n] @4:0:4-16:4:0
+--- "ab\n\n \n"
+...
+<<<
+END

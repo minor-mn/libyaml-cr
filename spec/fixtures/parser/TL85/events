@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
+=VAL style=3 pi=0 qi=1 value=[ foo\nbar\nbaz ] @0:0:0-27:6:1
+-DOC implicit=1 @28:7:0-28:7:0
+-STR @28:7:0-28:7:0

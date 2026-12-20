@@ -1,0 +1,10 @@
+name: libyaml
+version: 0.0.1
+
+description: |
+  A pure Crystal port of LibYAML 0.2.5 (scanner, parser, emitter, loader and dumper)
+  with no C dependency.
+
+crystal: ">= 1.10.0"
+
+license: MIT

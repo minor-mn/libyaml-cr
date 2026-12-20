@@ -1,0 +1,16 @@
+DOC si=1 ei=1 @0:0:0-138:7:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3,4:5,6:7, @0:0:0-138:7:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[name] @0:0:0-4:0:4
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Mark McGwire] @6:0:6-18:0:18
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[accomplishment] @19:1:0-33:1:14
+  5 SCALAR style=5 tag=[tag:yaml.org,2002:str] value=[Mark set a major league home run record in 1998.\n] @35:1:16-90:4:0
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[stats] @90:4:0-95:4:5
+  7 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[65 Home Runs\n0.278 Batting Average\n] @97:4:7-138:7:0
+name: Mark McGwire
+accomplishment: >
+  Mark set a major league home run record in 1998.
+stats: |
+  65 Home Runs
+  0.278 Batting Average
+<<<
+END

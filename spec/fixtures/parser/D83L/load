@@ -1,0 +1,10 @@
+DOC si=1 ei=1 @0:0:0-68:4:0
+  1 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=2,3, @0:0:0-68:4:0
+  2 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[explicit indent and chomp] @2:0:2-34:2:0
+  3 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[chomp and explicit indent] @36:2:2-68:4:0
+- |-
+  explicit indent and chomp
+- |-
+  chomp and explicit indent
+<<<
+END

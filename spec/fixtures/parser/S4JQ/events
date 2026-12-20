@@ -1,0 +1,9 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @36:1:0-36:1:0
++SEQ style=1 implicit=1 @36:1:0-36:1:0
+=VAL style=3 pi=0 qi=1 value=[12] @38:1:2-42:1:6
+=VAL style=1 pi=1 qi=0 value=[12] @45:2:2-47:2:4
+=VAL style=1 pi=1 qi=0 tag=[!] value=[12] @50:3:2-54:3:6
+-SEQ @55:4:0-55:4:0
+-DOC implicit=1 @55:4:0-55:4:0
+-STR @55:4:0-55:4:0

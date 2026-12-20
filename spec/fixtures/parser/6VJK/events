@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
+=VAL style=5 pi=0 qi=1 value=[Sammy Sosa completed another fine season with great stats.\n\n  63 Home Runs\n  0.288 Batting Average\n\nWhat a year!\n] @0:0:0-120:8:0
+-DOC implicit=1 @120:8:0-120:8:0
+-STR @120:8:0-120:8:0

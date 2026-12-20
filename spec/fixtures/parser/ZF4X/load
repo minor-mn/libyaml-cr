@@ -1,0 +1,18 @@
+DOC si=1 ei=1 @0:0:0-80:5:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3,8:9, @0:0:0-80:5:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Mark McGwire] @0:0:0-12:0:12
+  3 MAP style=2 tag=[tag:yaml.org,2002:map] pairs=4:5,6:7, @14:0:14-34:0:34
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[hr] @15:0:15-17:0:17
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[65] @19:0:19-21:0:21
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[avg] @23:0:23-26:0:26
+  7 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[0.278] @28:0:28-33:0:33
+  8 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Sammy Sosa] @35:1:0-45:1:10
+  9 MAP style=2 tag=[tag:yaml.org,2002:map] pairs=10:11,12:13, @47:1:12-79:4:3
+  10 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[hr] @53:2:4-55:2:6
+  11 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[63] @57:2:8-59:2:10
+  12 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[avg] @65:3:4-68:3:7
+  13 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[0.288] @70:3:9-75:3:14
+Mark McGwire: {hr: 65, avg: 0.278}
+Sammy Sosa: {hr: 63, avg: 0.288}
+<<<
+END

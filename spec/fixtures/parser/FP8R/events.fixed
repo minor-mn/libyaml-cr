@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
+=VAL style=5 pi=0 qi=1 value=[line1 line2 line3\n] @4:0:4-24:4:0
+-DOC implicit=1 @24:4:0-24:4:0
+-STR @24:4:0-24:4:0

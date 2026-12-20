@@ -1,0 +1,7 @@
+DOC si=0 ei=1 @0:0:0-24:2:0
+  1 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=2, @4:1:0-24:2:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[unicode anchor] @6:1:2-23:1:19
+---
+- unicode anchor
+<<<
+END

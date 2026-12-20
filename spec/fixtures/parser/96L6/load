@@ -1,0 +1,6 @@
+DOC si=0 ei=1 @0:0:0-63:4:0
+  1 SCALAR style=5 tag=[tag:yaml.org,2002:str] value=[Mark McGwire's year was crippled by a knee injury.\n] @4:0:4-63:4:0
+--- >
+  Mark McGwire's year was crippled by a knee injury.
+<<<
+END

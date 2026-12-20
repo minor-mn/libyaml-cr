@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
+=VAL style=3 pi=0 qi=1 value=[a\x00b\x07\x08\x09\x09\n\x0B\x0C\x0D\x1B "/\\] @0:0:0-32:0:32
+-DOC implicit=1 @33:1:0-33:1:0
+-STR @33:1:0-33:1:0

@@ -1,0 +1,11 @@
+---
+{
+  ? "plain key"
+  : "in-line value",
+  ? ""
+  : "",
+  ? "quoted key"
+  : [
+    "entry",
+  ],
+}

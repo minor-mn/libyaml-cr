@@ -1,0 +1,11 @@
+DOC si=1 ei=0 @0:0:0-17:2:3
+  1 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Bare document] @0:0:0-13:1:8
+Bare document
+...
+<<<
+DOC si=1 ei=1 @36:5:0-74:7:0
+  1 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[%!PS-Adobe-2.0 # Not the first line\n] @36:5:0-74:7:0
+--- |
+  %!PS-Adobe-2.0 # Not the first line
+<<<
+END

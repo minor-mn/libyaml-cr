@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 version=1.1 handle=[!] prefix=[tag:x:] @0:0:0-35:2:3
+=VAL style=1 pi=1 qi=0 value=[] @36:3:0-36:3:0
+-DOC implicit=1 @36:3:0-36:3:0
+-STR @36:3:0-36:3:0

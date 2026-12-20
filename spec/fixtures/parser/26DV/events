@@ -1,0 +1,33 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=3 pi=0 qi=1 value=[top1] @0:0:0-6:0:6
++MAP style=1 implicit=1 @12:1:2-12:1:2
+=VAL style=3 pi=0 qi=1 value=[key1] @12:1:2-18:1:8
+=VAL style=1 pi=1 qi=0 anchor=[alias1] value=[scalar1] @21:1:11-36:1:26
+-MAP @37:2:0-37:2:0
+=VAL style=2 pi=0 qi=1 value=[top2] @37:2:0-43:2:6
++MAP style=1 implicit=1 @49:3:2-49:3:2
+=VAL style=2 pi=0 qi=1 value=[key2] @49:3:2-55:3:8
+=VAL style=1 pi=1 qi=0 anchor=[alias2] value=[scalar2] @58:3:11-73:3:26
+-MAP @74:4:0-74:4:0
+=VAL style=1 pi=1 qi=0 value=[top3] @74:4:0-78:4:4
++MAP style=1 implicit=1 anchor=[node3] @80:4:6-90:5:2
+=ALI anchor=[alias1] @90:5:2-97:5:9
+=VAL style=1 pi=1 qi=0 value=[scalar3] @100:5:12-107:5:19
+-MAP @108:6:0-108:6:0
+=VAL style=1 pi=1 qi=0 value=[top4] @108:6:0-112:6:4
++MAP style=1 implicit=1 @117:7:2-117:7:2
+=ALI anchor=[alias2] @117:7:2-124:7:9
+=VAL style=1 pi=1 qi=0 value=[scalar4] @127:7:12-134:7:19
+-MAP @135:8:0-135:8:0
+=VAL style=1 pi=1 qi=0 value=[top5] @135:8:0-139:8:4
+=VAL style=1 pi=1 qi=0 value=[scalar5] @150:9:2-157:9:9
+=VAL style=1 pi=1 qi=0 value=[top6] @158:10:0-162:10:4
++MAP style=1 implicit=1 @167:11:2-167:11:2
+=VAL style=2 pi=0 qi=1 anchor=[anchor6] value=[key6] @167:11:2-182:11:17
+=VAL style=1 pi=1 qi=0 value=[scalar6] @185:11:20-192:11:27
+-MAP @193:12:0-193:12:0
+-MAP @193:12:0-193:12:0
+-DOC implicit=1 @193:12:0-193:12:0
+-STR @193:12:0-193:12:0

@@ -1,0 +1,7 @@
+DOC si=1 ei=1 @0:0:0-18:1:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3, @0:0:0-18:1:0
+  2 SCALAR style=2 tag=[tag:yaml.org,2002:str] value=[foo: bar\\] @0:0:0-11:0:11
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[baz'] @13:0:13-17:0:17
+'foo: bar\': baz'
+<<<
+END

@@ -1,0 +1,41 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[complex1] @0:0:0-8:0:8
++MAP style=1 implicit=1 @12:1:2-12:1:2
++SEQ style=1 implicit=1 @14:1:4-14:1:4
+=VAL style=1 pi=1 qi=0 value=[a] @16:1:6-17:1:7
+-SEQ @18:2:0-18:2:0
+=VAL style=1 pi=1 qi=0 value=[] @18:2:0-18:2:0
+-MAP @18:2:0-18:2:0
+=VAL style=1 pi=1 qi=0 value=[complex2] @18:2:0-26:2:8
++MAP style=1 implicit=1 @30:3:2-30:3:2
++SEQ style=1 implicit=1 @32:3:4-32:3:4
+=VAL style=1 pi=1 qi=0 value=[a] @34:3:6-35:3:7
+-SEQ @38:4:2-38:4:2
+=VAL style=1 pi=1 qi=0 value=[b] @40:4:4-41:4:5
+-MAP @42:5:0-42:5:0
+=VAL style=1 pi=1 qi=0 value=[complex3] @42:5:0-50:5:8
++MAP style=1 implicit=1 @54:6:2-54:6:2
++SEQ style=1 implicit=1 @56:6:4-56:6:4
+=VAL style=1 pi=1 qi=0 value=[a] @58:6:6-59:6:7
+-SEQ @62:7:2-62:7:2
+=VAL style=5 pi=0 qi=1 value=[b\n] @64:7:4-72:9:0
+-MAP @72:9:0-72:9:0
+=VAL style=1 pi=1 qi=0 value=[complex4] @72:9:0-80:9:8
++MAP style=1 implicit=1 @84:10:2-84:10:2
+=VAL style=5 pi=0 qi=1 value=[a\n] @86:10:4-94:12:0
+=VAL style=1 pi=1 qi=0 value=[] @97:12:3-97:12:3
+-MAP @98:13:0-98:13:0
+=VAL style=1 pi=1 qi=0 value=[complex5] @98:13:0-106:13:8
++MAP style=1 implicit=1 @110:14:2-110:14:2
++SEQ style=1 implicit=1 @112:14:4-112:14:4
+=VAL style=1 pi=1 qi=0 value=[a] @114:14:6-115:14:7
+-SEQ @118:15:2-118:15:2
++SEQ style=1 implicit=1 @120:15:4-120:15:4
+=VAL style=1 pi=1 qi=0 value=[b] @122:15:6-123:15:7
+-SEQ @124:16:0-124:16:0
+-MAP @124:16:0-124:16:0
+-MAP @124:16:0-124:16:0
+-DOC implicit=1 @124:16:0-124:16:0
+-STR @124:16:0-124:16:0

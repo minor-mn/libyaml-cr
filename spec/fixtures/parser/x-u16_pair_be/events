@@ -1,0 +1,8 @@
++STR enc=3 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[a] @0:0:0-1:0:1
+=VAL style=1 pi=1 qi=0 value=[😀] @3:0:3-4:0:4
+-MAP @5:1:0-5:1:0
+-DOC implicit=1 @5:1:0-5:1:0
+-STR @5:1:0-5:1:0

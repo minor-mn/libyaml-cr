@@ -1,0 +1,5 @@
+DOC si=1 ei=1 @0:0:0-11:1:0
+  1 SCALAR style=3 tag=[!foo] value=[bar] @0:0:0-10:0:10
+!foo "bar"
+<<<
+ERROR type=4 problem=[did not find expected <document end>] pmark=11:1:0

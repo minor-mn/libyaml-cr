@@ -1,0 +1,22 @@
+DOC si=1 ei=1 @0:0:0-177:7:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3,4:5,6:7,8:9,10:11,12:13, @0:0:0-177:7:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[unicode] @0:0:0-7:0:7
+  3 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[Sosa did fine.☺] @9:0:9-31:0:31
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[control] @32:1:0-39:1:7
+  5 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[\x081998\x091999\x092000\n] @41:1:9-63:1:31
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[hex esc] @64:2:0-71:2:7
+  7 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[\x0D\n is \x0D\n] @73:2:9-91:2:27
+  8 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[single] @93:4:0-99:4:6
+  9 SCALAR style=2 tag=[tag:yaml.org,2002:str] value=["Howdy!" he cried.] @101:4:8-121:4:28
+  10 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[quoted] @122:5:0-128:5:6
+  11 SCALAR style=2 tag=[tag:yaml.org,2002:str] value=[ # Not a 'comment'.] @130:5:8-153:5:31
+  12 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[tie-fighter] @154:6:0-165:6:11
+  13 SCALAR style=2 tag=[tag:yaml.org,2002:str] value=[|\\-*-/|] @167:6:13-176:6:22
+unicode: "Sosa did fine.\u263A"
+control: "\b1998\t1999\t2000\n"
+hex esc: "\r\n is \r\n"
+single: '"Howdy!" he cried.'
+quoted: ' # Not a ''comment''.'
+tie-fighter: '|\-*-/|'
+<<<
+END

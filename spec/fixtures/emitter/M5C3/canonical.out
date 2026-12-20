@@ -1,0 +1,7 @@
+---
+{
+  ? "literal"
+  : "value\n",
+  ? "folded"
+  : !foo "value\n",
+}

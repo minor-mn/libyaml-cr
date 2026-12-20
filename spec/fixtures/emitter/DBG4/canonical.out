@@ -1,0 +1,15 @@
+---
+[
+  "::vector",
+  ": - ()",
+  "Up, up, and away!",
+  "-123",
+  "http://example.com/foo#bar",
+  [
+    "::vector",
+    ": - ()",
+    "Up, up and away!",
+    "-123",
+    "http://example.com/foo#bar",
+  ],
+]

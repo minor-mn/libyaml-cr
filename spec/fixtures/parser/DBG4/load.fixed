@@ -1,0 +1,21 @@
+DOC si=1 ei=1 @27:1:0-218:12:0
+  1 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=2,3,4,5,6,7, @27:1:0-218:12:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[::vector] @29:1:2-37:1:10
+  3 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[: - ()] @40:2:2-48:2:10
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Up, up, and away!] @51:3:2-68:3:19
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[-123] @71:4:2-75:4:6
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[http://example.com/foo#bar] @78:5:2-104:5:28
+  7 SEQ style=2 tag=[tag:yaml.org,2002:seq] items=8,9,10,11,12, @133:7:2-217:11:30
+  8 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[::vector] @135:7:4-143:7:12
+  9 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[: - ()] @147:8:2-155:8:10
+  10 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[Up, up and away!] @159:9:2-177:9:20
+  11 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[-123] @181:10:2-185:10:6
+  12 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[http://example.com/foo#bar] @189:11:2-215:11:28
+- ::vector
+- ": - ()"
+- Up, up, and away!
+- -123
+- http://example.com/foo#bar
+- ['::vector', ": - ()", "Up, up and away!", -123, 'http://example.com/foo#bar']
+<<<
+END

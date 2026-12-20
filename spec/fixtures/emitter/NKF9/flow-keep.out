@@ -1,0 +1,7 @@
+---
+key: value
+'': empty key
+--- {key: value, '': empty key}
+---
+'':
+--- {'': ''}

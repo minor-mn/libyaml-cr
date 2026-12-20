@@ -1,0 +1,40 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
+=VAL style=1 pi=0 qi=0 anchor=[a1] tag=[tag:yaml.org,2002:str] value=[scalar1] @4:1:0-21:3:7
+-DOC implicit=1 @22:4:0-22:4:0
++DOC implicit=0 @22:4:0-25:4:3
+=VAL style=1 pi=0 qi=0 anchor=[a2] tag=[tag:yaml.org,2002:str] value=[scalar2] @26:5:0-43:7:7
+-DOC implicit=1 @44:8:0-44:8:0
++DOC implicit=0 @44:8:0-47:8:3
+=VAL style=1 pi=0 qi=0 anchor=[a3] tag=[tag:yaml.org,2002:str] value=[scalar3] @48:9:0-65:10:13
+-DOC implicit=1 @66:11:0-66:11:0
++DOC implicit=0 @66:11:0-69:11:3
++MAP style=1 implicit=0 anchor=[a4] tag=[tag:yaml.org,2002:map] @70:12:0-80:13:0
+=VAL style=1 pi=0 qi=0 anchor=[a5] tag=[tag:yaml.org,2002:str] value=[key5] @80:13:0-94:13:14
+=VAL style=1 pi=1 qi=0 value=[value4] @96:13:16-102:13:22
+-MAP @103:14:0-103:14:0
+-DOC implicit=1 @103:14:0-103:14:0
++DOC implicit=0 @103:14:0-106:14:3
++MAP style=1 implicit=1 @107:15:0-107:15:0
+=VAL style=1 pi=1 qi=0 value=[a6] @107:15:0-109:15:2
+=VAL style=1 pi=1 qi=0 value=[1] @111:15:4-112:15:5
+=VAL style=1 pi=1 qi=0 anchor=[anchor6] value=[b6] @113:16:0-124:16:11
+=VAL style=1 pi=1 qi=0 value=[2] @126:16:13-127:16:14
+-MAP @128:17:0-128:17:0
+-DOC implicit=1 @128:17:0-128:17:0
++DOC implicit=0 @128:17:0-131:17:3
++MAP style=1 implicit=0 tag=[tag:yaml.org,2002:map] @132:18:0-138:19:0
+=VAL style=1 pi=0 qi=0 anchor=[a8] tag=[tag:yaml.org,2002:str] value=[key8] @138:19:0-152:19:14
+=VAL style=1 pi=1 qi=0 value=[value7] @154:19:16-160:19:22
+-MAP @161:20:0-161:20:0
+-DOC implicit=1 @161:20:0-161:20:0
++DOC implicit=0 @161:20:0-164:20:3
++MAP style=1 implicit=0 tag=[tag:yaml.org,2002:map] @165:21:0-171:22:0
+=VAL style=1 pi=0 qi=0 anchor=[a10] tag=[tag:yaml.org,2002:str] value=[key10] @171:22:0-187:22:16
+=VAL style=1 pi=1 qi=0 value=[value9] @189:22:18-195:22:24
+-MAP @196:23:0-196:23:0
+-DOC implicit=1 @196:23:0-196:23:0
++DOC implicit=0 @196:23:0-199:23:3
+=VAL style=1 pi=0 qi=0 anchor=[a11] tag=[tag:yaml.org,2002:str] value=[value11] @200:24:0-218:25:7
+-DOC implicit=1 @219:26:0-219:26:0
+-STR @219:26:0-219:26:0

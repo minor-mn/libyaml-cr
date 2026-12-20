@@ -1,0 +1,2 @@
++STR enc=1 @0:0:0-0:0:0
+ERROR type=3 problem=[found unknown directive name] pmark=4:0:4 context=[while scanning a directive] cmark=0:0:0

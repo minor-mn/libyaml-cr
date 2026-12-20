@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
+=VAL style=3 pi=0 qi=1 value=[􏿿ÿ\x00] @0:0:0-22:0:22
+-DOC implicit=1 @23:1:0-23:1:0
+-STR @23:1:0-23:1:0

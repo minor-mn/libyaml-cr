@@ -1,0 +1,30 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++SEQ style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[a?string] @2:0:2-10:0:10
+=VAL style=1 pi=1 qi=0 value=[another ? string] @13:1:2-29:1:18
++MAP style=1 implicit=1 @32:2:2-32:2:2
+=VAL style=1 pi=1 qi=0 value=[key] @32:2:2-35:2:5
+=VAL style=1 pi=1 qi=0 value=[value?] @37:2:7-43:2:13
+-MAP @44:3:0-44:3:0
++SEQ style=2 implicit=1 @46:3:2-47:3:3
+=VAL style=1 pi=1 qi=0 value=[a?string] @47:3:3-55:3:11
+-SEQ @55:3:11-56:3:12
++SEQ style=2 implicit=1 @59:4:2-60:4:3
+=VAL style=1 pi=1 qi=0 value=[another ? string] @60:4:3-76:4:19
+-SEQ @76:4:19-77:4:20
++MAP style=2 implicit=1 @80:5:2-81:5:3
+=VAL style=1 pi=1 qi=0 value=[key] @81:5:3-84:5:6
+=VAL style=1 pi=1 qi=0 value=[value?] @86:5:8-92:5:14
+-MAP @93:5:15-94:5:16
++MAP style=2 implicit=1 @97:6:2-98:6:3
+=VAL style=1 pi=1 qi=0 value=[key] @98:6:3-101:6:6
+=VAL style=1 pi=1 qi=0 value=[value?] @103:6:8-109:6:14
+-MAP @109:6:14-110:6:15
++MAP style=2 implicit=1 @113:7:2-114:7:3
+=VAL style=1 pi=1 qi=0 value=[key?] @114:7:3-118:7:7
+=VAL style=1 pi=1 qi=0 value=[value] @120:7:9-125:7:14
+-MAP @126:7:15-127:7:16
+-SEQ @128:8:0-128:8:0
+-DOC implicit=1 @128:8:0-128:8:0
+-STR @128:8:0-128:8:0

@@ -1,0 +1,18 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @254:7:0-257:7:3
++SEQ style=1 implicit=0 tag=[tag:yaml.org,2002:omap] @258:7:4-265:8:0
++MAP style=1 implicit=1 @267:8:2-267:8:2
+=VAL style=1 pi=1 qi=0 value=[Mark McGwire] @267:8:2-279:8:14
+=VAL style=1 pi=1 qi=0 value=[65] @281:8:16-283:8:18
+-MAP @284:9:0-284:9:0
++MAP style=1 implicit=1 @286:9:2-286:9:2
+=VAL style=1 pi=1 qi=0 value=[Sammy Sosa] @286:9:2-296:9:12
+=VAL style=1 pi=1 qi=0 value=[63] @298:9:14-300:9:16
+-MAP @301:10:0-301:10:0
++MAP style=1 implicit=1 @303:10:2-303:10:2
+=VAL style=1 pi=1 qi=0 value=[Ken Griffy] @303:10:2-313:10:12
+=VAL style=1 pi=1 qi=0 value=[58] @315:10:14-317:10:16
+-MAP @318:11:0-318:11:0
+-SEQ @318:11:0-318:11:0
+-DOC implicit=1 @318:11:0-318:11:0
+-STR @318:11:0-318:11:0

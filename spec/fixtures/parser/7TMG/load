@@ -1,0 +1,7 @@
+DOC si=0 ei=1 @0:0:0-31:4:0
+  1 SEQ style=2 tag=[tag:yaml.org,2002:seq] items=2,3, @4:1:0-30:3:8
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[word1] @6:1:2-11:1:7
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[word2] @24:3:2-29:3:7
+--- [word1, word2]
+<<<
+END

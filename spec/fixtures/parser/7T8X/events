@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
+=VAL style=5 pi=0 qi=1 value=[\nfolded line\nnext line\n  * bullet\n\n  * list\n  * lines\n\nlast line\n] @0:0:0-78:15:0
+-DOC implicit=1 @88:16:0-88:16:0
+-STR @88:16:0-88:16:0

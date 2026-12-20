@@ -1,0 +1,14 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[safe] @0:0:0-4:0:4
+=VAL style=1 pi=1 qi=0 value=[a!"#$%&'()*+,-./09:;<=>?@AZ[\\]^_`az{|}~ !"#$%&'()*+,-./09:;<=>?@AZ[\\]^_`az{|}~] @6:0:6-89:1:43
+=VAL style=1 pi=1 qi=0 value=[safe question mark] @90:2:0-108:2:18
+=VAL style=1 pi=1 qi=0 value=[?foo] @110:2:20-114:2:24
+=VAL style=1 pi=1 qi=0 value=[safe colon] @115:3:0-125:3:10
+=VAL style=1 pi=1 qi=0 value=[:foo] @127:3:12-131:3:16
+=VAL style=1 pi=1 qi=0 value=[safe dash] @132:4:0-141:4:9
+=VAL style=1 pi=1 qi=0 value=[-foo] @143:4:11-147:4:15
+-MAP @148:5:0-148:5:0
+-DOC implicit=1 @148:5:0-148:5:0
+-STR @148:5:0-148:5:0

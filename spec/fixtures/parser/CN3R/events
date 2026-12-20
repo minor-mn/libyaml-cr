@@ -1,0 +1,22 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++SEQ style=2 implicit=1 anchor=[flowseq] @0:0:0-10:0:10
++MAP style=2 implicit=1 @12:1:1-12:1:1
+=VAL style=1 pi=1 qi=0 value=[a] @12:1:1-13:1:2
+=VAL style=1 pi=1 qi=0 value=[b] @15:1:4-16:1:5
+-MAP @16:1:5-16:1:5
++MAP style=2 implicit=1 @19:2:1-19:2:1
+=VAL style=1 pi=1 qi=0 anchor=[c] value=[c] @19:2:1-23:2:5
+=VAL style=1 pi=1 qi=0 value=[d] @25:2:7-26:2:8
+-MAP @26:2:8-26:2:8
++MAP style=2 implicit=1 @29:3:1-30:3:2
+=VAL style=1 pi=1 qi=0 anchor=[e] value=[e] @31:3:3-35:3:7
+=VAL style=1 pi=1 qi=0 value=[f] @37:3:9-38:3:10
+-MAP @39:3:11-40:3:12
++MAP style=2 implicit=1 anchor=[g] @43:4:1-47:4:5
+=VAL style=1 pi=1 qi=0 value=[g] @48:4:6-49:4:7
+=VAL style=1 pi=1 qi=0 value=[h] @51:4:9-52:4:10
+-MAP @53:4:11-54:4:12
+-SEQ @55:5:0-56:5:1
+-DOC implicit=1 @57:6:0-57:6:0
+-STR @57:6:0-57:6:0

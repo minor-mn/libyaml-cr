@@ -1,0 +1,12 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @87:3:0-90:3:3
++MAP style=1 implicit=0 tag=[tag:yaml.org,2002:set] @91:3:4-97:4:0
+=VAL style=1 pi=1 qi=0 value=[Mark McGwire] @99:4:2-111:4:14
+=VAL style=1 pi=1 qi=0 value=[] @112:5:0-112:5:0
+=VAL style=1 pi=1 qi=0 value=[Sammy Sosa] @114:5:2-124:5:12
+=VAL style=1 pi=1 qi=0 value=[] @125:6:0-125:6:0
+=VAL style=1 pi=1 qi=0 value=[Ken Griff] @127:6:2-136:6:11
+=VAL style=1 pi=1 qi=0 value=[] @137:7:0-137:7:0
+-MAP @137:7:0-137:7:0
+-DOC implicit=1 @137:7:0-137:7:0
+-STR @137:7:0-137:7:0

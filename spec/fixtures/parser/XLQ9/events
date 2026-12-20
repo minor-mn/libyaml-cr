@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
+=VAL style=1 pi=1 qi=0 value=[scalar %YAML 1.2] @4:1:0-20:2:9
+-DOC implicit=1 @21:3:0-21:3:0
+-STR @21:3:0-21:3:0

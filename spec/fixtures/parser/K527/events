@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
+=VAL style=5 pi=0 qi=1 value=[trimmed\n\n\nas space] @0:0:0-32:7:0
+-DOC implicit=1 @32:7:0-32:7:0
+-STR @32:7:0-32:7:0

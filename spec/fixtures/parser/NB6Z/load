@@ -1,0 +1,9 @@
+DOC si=1 ei=1 @0:0:0-31:5:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3, @0:0:0-31:5:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[key] @0:0:0-3:0:3
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[value with\ntabs] @7:1:2-30:4:6
+key: 'value with
+
+  tabs'
+<<<
+END

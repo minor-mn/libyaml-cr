@@ -1,0 +1,11 @@
+DOC si=1 ei=1 @0:0:0-79:8:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3,4:5, @0:0:0-79:8:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Folding] @0:0:0-7:0:7
+  3 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[Empty line\nas a line feed] @11:1:2-41:3:17
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Chomping] @42:4:0-50:4:8
+  5 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[Clipped empty lines\n] @52:4:10-79:8:0
+Folding: "Empty line\nas a line feed"
+Chomping: |
+  Clipped empty lines
+<<<
+END

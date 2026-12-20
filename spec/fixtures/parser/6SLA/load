@@ -1,0 +1,11 @@
+DOC si=1 ei=1 @0:0:0-58:2:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3,4:5, @0:0:0-58:2:0
+  2 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[foo\nbar:baz\x09x \\$%^&*()x] @0:0:0-28:0:28
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[23] @30:0:30-32:0:32
+  4 SCALAR style=2 tag=[tag:yaml.org,2002:str] value=[x\\ny:z\\tx $%^&*()x] @33:1:0-53:1:20
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[24] @55:1:22-57:1:24
+? "foo\nbar:baz\tx \\$%^&*()x"
+: 23
+'x\ny:z\tx $%^&*()x': 24
+<<<
+END

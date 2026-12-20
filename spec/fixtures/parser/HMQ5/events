@@ -1,0 +1,10 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=3 pi=0 qi=0 anchor=[a1] tag=[tag:yaml.org,2002:str] value=[foo] @0:0:0-15:0:15
+=VAL style=1 pi=0 qi=0 tag=[tag:yaml.org,2002:str] value=[bar] @19:1:2-28:1:11
+=VAL style=1 pi=1 qi=0 anchor=[a2] value=[baz] @29:2:0-36:2:7
+=ALI anchor=[a1] @39:2:10-42:2:13
+-MAP @43:3:0-43:3:0
+-DOC implicit=1 @43:3:0-43:3:0
+-STR @43:3:0-43:3:0

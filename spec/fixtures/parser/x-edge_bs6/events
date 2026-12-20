@@ -1,0 +1,2 @@
++STR enc=1 @0:0:0-0:0:0
+ERROR type=3 problem=[found a tab character where an indentation space is expected] pmark=2:1:0 context=[while scanning a block scalar] cmark=0:0:0

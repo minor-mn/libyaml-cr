@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
+=VAL style=3 pi=0 qi=1 value=[2 inline\x09tab] @0:0:0-15:0:15
+-DOC implicit=1 @16:1:0-16:1:0
+-STR @16:1:0-16:1:0

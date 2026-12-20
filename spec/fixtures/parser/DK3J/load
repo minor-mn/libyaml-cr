@@ -1,0 +1,5 @@
+DOC si=0 ei=1 @0:0:0-6:1:0
+  1 SCALAR style=5 tag=[tag:yaml.org,2002:str] value=[] @4:0:4-6:1:0
+--- ""
+<<<
+ERROR type=4 problem=[did not find expected <document start>] pmark=6:1:0

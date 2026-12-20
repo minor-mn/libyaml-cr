@@ -1,0 +1,5 @@
+DOC si=0 ei=1 @0:0:0-22:2:0
+  1 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[scalar1] @4:1:0-11:1:7
+--- scalar1
+<<<
+ERROR type=4 problem=[did not find expected <document end>] pmark=22:2:0

@@ -1,0 +1,18 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @27:1:0-27:1:0
++SEQ style=1 implicit=1 @27:1:0-27:1:0
+=VAL style=1 pi=1 qi=0 value=[::vector] @29:1:2-37:1:10
+=VAL style=3 pi=0 qi=1 value=[: - ()] @40:2:2-48:2:10
+=VAL style=1 pi=1 qi=0 value=[Up, up, and away!] @51:3:2-68:3:19
+=VAL style=1 pi=1 qi=0 value=[-123] @71:4:2-75:4:6
+=VAL style=1 pi=1 qi=0 value=[http://example.com/foo#bar] @78:5:2-104:5:28
++SEQ style=2 implicit=1 @133:7:2-134:7:3
+=VAL style=1 pi=1 qi=0 value=[::vector] @135:7:4-143:7:12
+=VAL style=3 pi=0 qi=1 value=[: - ()] @147:8:2-155:8:10
+=VAL style=3 pi=0 qi=1 value=[Up, up and away!] @159:9:2-177:9:20
+=VAL style=1 pi=1 qi=0 value=[-123] @181:10:2-185:10:6
+=VAL style=1 pi=1 qi=0 value=[http://example.com/foo#bar] @189:11:2-215:11:28
+-SEQ @216:11:29-217:11:30
+-SEQ @218:12:0-218:12:0
+-DOC implicit=1 @218:12:0-218:12:0
+-STR @218:12:0-218:12:0

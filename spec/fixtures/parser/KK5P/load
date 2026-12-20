@@ -1,0 +1,46 @@
+DOC si=1 ei=1 @0:0:0-124:16:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3,7:8,12:13,17:18,21:22, @0:0:0-124:16:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[complex1] @0:0:0-8:0:8
+  3 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=4:6, @12:1:2-18:2:0
+  4 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=5, @14:1:4-18:2:0
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[a] @16:1:6-17:1:7
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[] @18:2:0-18:2:0
+  7 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[complex2] @18:2:0-26:2:8
+  8 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=9:11, @30:3:2-42:5:0
+  9 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=10, @32:3:4-38:4:2
+  10 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[a] @34:3:6-35:3:7
+  11 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[b] @40:4:4-41:4:5
+  12 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[complex3] @42:5:0-50:5:8
+  13 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=14:16, @54:6:2-72:9:0
+  14 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=15, @56:6:4-62:7:2
+  15 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[a] @58:6:6-59:6:7
+  16 SCALAR style=5 tag=[tag:yaml.org,2002:str] value=[b\n] @64:7:4-72:9:0
+  17 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[complex4] @72:9:0-80:9:8
+  18 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=19:20, @84:10:2-98:13:0
+  19 SCALAR style=5 tag=[tag:yaml.org,2002:str] value=[a\n] @86:10:4-94:12:0
+  20 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[] @97:12:3-97:12:3
+  21 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[complex5] @98:13:0-106:13:8
+  22 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=23:25, @110:14:2-124:16:0
+  23 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=24, @112:14:4-118:15:2
+  24 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[a] @114:14:6-115:14:7
+  25 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=26, @120:15:4-124:16:0
+  26 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[b] @122:15:6-123:15:7
+complex1:
+  ? - a
+  :
+complex2:
+  ? - a
+  : b
+complex3:
+  ? - a
+  : >
+    b
+complex4:
+  ? >
+    a
+  :
+complex5:
+  ? - a
+  : - b
+<<<
+END

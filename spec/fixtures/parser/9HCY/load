@@ -1,0 +1,11 @@
+DOC si=1 ei=1 @0:0:0-11:1:0
+  1 SCALAR style=3 tag=[!foo] value=[bar] @0:0:0-10:0:10
+!foo "bar"
+<<<
+DOC si=0 ei=1 handle=[!] prefix=[tag:example.com,2000:app/] @11:1:0-59:4:0
+  1 SCALAR style=3 tag=[tag:example.com,2000:app/foo] value=[bar] @48:3:0-58:3:10
+...
+%TAG ! tag:example.com,2000:app/
+--- !foo "bar"
+<<<
+END

@@ -1,0 +1,5 @@
+DOC si=1 ei=1 @0:0:0-23:2:0
+  1 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[3 trailing\x09 tab] @0:0:0-22:1:8
+"3 trailing\t tab"
+<<<
+END

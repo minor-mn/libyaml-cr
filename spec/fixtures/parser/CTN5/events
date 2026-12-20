@@ -1,0 +1,7 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
++SEQ style=2 implicit=1 @4:1:0-5:1:1
+=VAL style=1 pi=1 qi=0 value=[a] @6:1:2-7:1:3
+=VAL style=1 pi=1 qi=0 value=[b] @9:1:5-10:1:6
+=VAL style=1 pi=1 qi=0 value=[c] @12:1:8-13:1:9
+ERROR type=4 problem=[did not find expected node content] pmark=15:1:11 context=[while parsing a flow node] cmark=15:1:11

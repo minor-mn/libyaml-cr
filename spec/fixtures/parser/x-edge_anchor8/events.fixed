@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
+=ALI anchor=[a#] @0:0:0-3:0:3
+-DOC implicit=1 @4:1:0-4:1:0
+-STR @4:1:0-4:1:0

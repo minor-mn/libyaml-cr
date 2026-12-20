@@ -1,0 +1,22 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
++MAP style=1 implicit=1 @4:1:0-4:1:0
+=VAL style=1 pi=1 qi=0 value=[time] @4:1:0-8:1:4
+=VAL style=1 pi=1 qi=0 value=[20:03:20] @10:1:6-18:1:14
+=VAL style=1 pi=1 qi=0 value=[player] @19:2:0-25:2:6
+=VAL style=1 pi=1 qi=0 value=[Sammy Sosa] @27:2:8-37:2:18
+=VAL style=1 pi=1 qi=0 value=[action] @38:3:0-44:3:6
+=VAL style=1 pi=1 qi=0 value=[strike (miss)] @46:3:8-59:3:21
+-MAP @60:4:0-60:4:0
+-DOC implicit=0 @60:4:0-63:4:3
++DOC implicit=0 @64:5:0-67:5:3
++MAP style=1 implicit=1 @68:6:0-68:6:0
+=VAL style=1 pi=1 qi=0 value=[time] @68:6:0-72:6:4
+=VAL style=1 pi=1 qi=0 value=[20:03:47] @74:6:6-82:6:14
+=VAL style=1 pi=1 qi=0 value=[player] @83:7:0-89:7:6
+=VAL style=1 pi=1 qi=0 value=[Sammy Sosa] @91:7:8-101:7:18
+=VAL style=1 pi=1 qi=0 value=[action] @102:8:0-108:8:6
+=VAL style=1 pi=1 qi=0 value=[grand slam] @110:8:8-120:8:18
+-MAP @121:9:0-121:9:0
+-DOC implicit=0 @121:9:0-124:9:3
+-STR @125:10:0-125:10:0

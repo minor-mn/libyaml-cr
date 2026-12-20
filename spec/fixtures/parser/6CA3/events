@@ -1,0 +1,2 @@
++STR enc=1 @0:0:0-0:0:0
+ERROR type=3 problem=[found character that cannot start any token] pmark=0:0:0 context=[while scanning for the next token] cmark=0:0:0

@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
+=VAL style=2 pi=0 qi=1 value=[here's to "quotes"] @4:1:0-25:1:21
+-DOC implicit=1 @26:2:0-26:2:0
+-STR @26:2:0-26:2:0

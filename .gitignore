@@ -1,0 +1,22 @@
+# Crystal
+/lib/
+/bin/
+/.shards/
+/docs/
+*.dwarf
+
+# Libraries don't need dependency lock
+/shard.lock
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.DocumentRevisions-V100
+.TemporaryItems
+.VolumeIcon.icns
+.apdisk

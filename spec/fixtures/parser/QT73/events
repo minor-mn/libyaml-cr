@@ -1,0 +1,3 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @10:1:0-10:1:0
+ERROR type=4 problem=[did not find expected node content] pmark=10:1:0 context=[while parsing a block node] cmark=10:1:0

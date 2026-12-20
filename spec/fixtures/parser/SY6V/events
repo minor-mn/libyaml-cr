@@ -1,0 +1,2 @@
++STR enc=1 @0:0:0-0:0:0
+ERROR type=3 problem=[block sequence entries are not allowed in this context] pmark=8:0:8

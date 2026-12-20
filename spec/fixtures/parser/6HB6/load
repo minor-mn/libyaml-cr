@@ -1,0 +1,18 @@
+DOC si=1 ei=1 @79:3:0-301:12:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3, @79:3:0-301:12:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Not indented] @79:3:0-91:3:12
+  3 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=4:5,6:7, @94:4:1-301:12:0
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[By one space] @94:4:1-106:4:13
+  5 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[By four\n  spaces\n] @108:4:15-135:7:0
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Flow style] @136:7:1-146:7:11
+  7 SEQ style=2 tag=[tag:yaml.org,2002:seq] items=8,9,10, @148:7:13-273:11:5
+  8 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[By two] @173:8:3-179:8:9
+  9 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Also by two] @206:9:2-217:9:13
+  10 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Still by two] @239:10:3-251:10:15
+Not indented:
+  By one space: |
+    By four
+      spaces
+  Flow style: [By two, Also by two, Still by two]
+<<<
+END

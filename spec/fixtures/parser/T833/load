@@ -1,0 +1,1 @@
+ERROR type=4 problem=[did not find expected ',' or '}'] pmark=18:3:4 context=[while parsing a flow mapping] cmark=4:1:0

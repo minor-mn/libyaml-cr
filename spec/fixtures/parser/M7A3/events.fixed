@@ -1,0 +1,8 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[Bare document] @0:0:0-13:1:8
+-DOC implicit=0 @14:2:0-17:2:3
++DOC implicit=1 @36:5:0-36:5:0
+=VAL style=4 pi=0 qi=1 value=[%!PS-Adobe-2.0 # Not the first line\n] @36:5:0-74:7:0
+-DOC implicit=1 @74:7:0-74:7:0
+-STR @74:7:0-74:7:0

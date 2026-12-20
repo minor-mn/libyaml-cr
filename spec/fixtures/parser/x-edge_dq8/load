@@ -1,0 +1,5 @@
+DOC si=1 ei=1 @0:0:0-33:1:0
+  1 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[a\x00b\x07\x08\x09\x09\n\x0B\x0C\x0D\x1B "/\\] @0:0:0-32:0:32
+"a\0b\a\b\t\t\n\v\f\r\e \"/\\"
+<<<
+END

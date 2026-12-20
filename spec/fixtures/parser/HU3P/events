@@ -1,0 +1,6 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[key] @0:0:0-3:0:3
+=VAL style=1 pi=1 qi=0 value=[word1 word2 no] @7:1:2-23:2:4
+ERROR type=3 problem=[mapping values are not allowed in this context] pmark=23:2:4

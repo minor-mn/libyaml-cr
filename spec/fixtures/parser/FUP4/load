@@ -1,0 +1,9 @@
+DOC si=1 ei=1 @0:0:0-12:1:0
+  1 SEQ style=2 tag=[tag:yaml.org,2002:seq] items=2,3, @0:0:0-11:0:11
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[a] @1:0:1-2:0:2
+  3 SEQ style=2 tag=[tag:yaml.org,2002:seq] items=4,5, @4:0:4-10:0:10
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[b] @5:0:5-6:0:6
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[c] @8:0:8-9:0:9
+[a, [b, c]]
+<<<
+END

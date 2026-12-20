@@ -1,0 +1,19 @@
+DOC si=1 ei=1 @0:0:0-127:5:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3,4:5,6:7,8:9,10:11, @0:0:0-127:5:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[a!"#$%&'()*+,-./09:;<=>?@AZ[\\]^_`az{|}~] @0:0:0-39:0:39
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[safe] @41:0:41-45:0:45
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[?foo] @46:1:0-50:1:4
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[safe question mark] @52:1:6-70:1:24
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[:foo] @71:2:0-75:2:4
+  7 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[safe colon] @77:2:6-87:2:16
+  8 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[-foo] @88:3:0-92:3:4
+  9 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[safe dash] @94:3:6-103:3:15
+  10 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[this is#not] @104:4:0-115:4:11
+  11 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[a comment] @117:4:13-126:4:22
+a!"#$%&'()*+,-./09:;<=>?@AZ[\]^_`az{|}~: safe
+?foo: safe question mark
+:foo: safe colon
+-foo: safe dash
+this is#not: a comment
+<<<
+END

@@ -1,0 +1,15 @@
+DOC si=1 ei=1 @0:0:0-88:16:0
+  1 SCALAR style=5 tag=[tag:yaml.org,2002:str] value=[\nfolded line\nnext line\n  * bullet\n\n  * list\n  * lines\n\nlast line\n] @0:0:0-78:15:0
+>2
+
+  folded line
+
+  next line
+    * bullet
+
+    * list
+    * lines
+
+  last line
+<<<
+END

@@ -1,0 +1,10 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[First occurrence] @0:0:0-16:0:16
+=VAL style=1 pi=1 qi=0 anchor=[anchor] value=[Value] @18:0:18-31:0:31
+=VAL style=1 pi=1 qi=0 value=[Second occurrence] @32:1:0-49:1:17
+=ALI anchor=[anchor] @51:1:19-58:1:26
+-MAP @59:2:0-59:2:0
+-DOC implicit=1 @59:2:0-59:2:0
+-STR @59:2:0-59:2:0

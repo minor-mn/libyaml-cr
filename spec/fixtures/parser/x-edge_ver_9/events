@@ -1,0 +1,2 @@
++STR enc=1 @0:0:0-0:0:0
+ERROR type=4 problem=[found incompatible YAML document] pmark=0:0:0

@@ -1,0 +1,17 @@
+DOC si=1 ei=1 @0:0:0-135:9:0
+  1 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=2,3,4,5, @0:0:0-135:9:0
+  2 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[literal\n] @2:0:2-29:2:0
+  3 SCALAR style=5 tag=[tag:yaml.org,2002:str] value=[ folded\n] @31:2:2-68:4:0
+  4 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[keep\n\n] @70:4:2-102:7:0
+  5 SCALAR style=5 tag=[tag:yaml.org,2002:str] value=[ strip] @104:7:2-135:9:0
+- |
+  literal
+- >2
+   folded
+- |+
+  keep
+
+- >2-
+   strip
+<<<
+END

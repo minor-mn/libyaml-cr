@@ -1,0 +1,4 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
+=VAL style=1 pi=1 qi=0 anchor=[anchor] value=[a] @4:0:4-13:0:13
+ERROR type=3 problem=[mapping values are not allowed in this context] pmark=13:0:13

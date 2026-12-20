@@ -1,0 +1,24 @@
+DOC si=1 ei=1 @0:0:0-94:8:0
+  1 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=2,9, @0:0:0-94:8:0
+  2 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=3:4,5:6,7:8, @4:1:2-48:4:0
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[name] @4:1:2-8:1:6
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Mark McGwire] @10:1:8-22:1:20
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[hr] @25:2:2-27:2:4
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[65] @31:2:8-33:2:10
+  7 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[avg] @36:3:2-39:3:5
+  8 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[0.278] @42:3:8-47:3:13
+  9 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=10:11,12:13,14:15, @52:5:2-94:8:0
+  10 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[name] @52:5:2-56:5:6
+  11 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Sammy Sosa] @58:5:8-68:5:18
+  12 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[hr] @71:6:2-73:6:4
+  13 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[63] @77:6:8-79:6:10
+  14 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[avg] @82:7:2-85:7:5
+  15 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[0.288] @88:7:8-93:7:13
+- name: Mark McGwire
+  hr: 65
+  avg: 0.278
+- name: Sammy Sosa
+  hr: 63
+  avg: 0.288
+<<<
+END

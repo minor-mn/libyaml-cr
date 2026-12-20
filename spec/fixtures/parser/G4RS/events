@@ -1,0 +1,18 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[unicode] @0:0:0-7:0:7
+=VAL style=3 pi=0 qi=1 value=[Sosa did fine.☺] @9:0:9-31:0:31
+=VAL style=1 pi=1 qi=0 value=[control] @32:1:0-39:1:7
+=VAL style=3 pi=0 qi=1 value=[\x081998\x091999\x092000\n] @41:1:9-63:1:31
+=VAL style=1 pi=1 qi=0 value=[hex esc] @64:2:0-71:2:7
+=VAL style=3 pi=0 qi=1 value=[\x0D\n is \x0D\n] @73:2:9-91:2:27
+=VAL style=1 pi=1 qi=0 value=[single] @93:4:0-99:4:6
+=VAL style=2 pi=0 qi=1 value=["Howdy!" he cried.] @101:4:8-121:4:28
+=VAL style=1 pi=1 qi=0 value=[quoted] @122:5:0-128:5:6
+=VAL style=2 pi=0 qi=1 value=[ # Not a 'comment'.] @130:5:8-153:5:31
+=VAL style=1 pi=1 qi=0 value=[tie-fighter] @154:6:0-165:6:11
+=VAL style=2 pi=0 qi=1 value=[|\\-*-/|] @167:6:13-176:6:22
+-MAP @177:7:0-177:7:0
+-DOC implicit=1 @177:7:0-177:7:0
+-STR @177:7:0-177:7:0

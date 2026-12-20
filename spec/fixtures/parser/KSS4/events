@@ -1,0 +1,8 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
+=VAL style=3 pi=0 qi=1 value=[quoted string] @4:0:4-19:1:7
+-DOC implicit=1 @20:2:0-20:2:0
++DOC implicit=0 @20:2:0-23:2:3
+=VAL style=1 pi=1 qi=0 anchor=[node] value=[foo] @24:2:4-33:2:13
+-DOC implicit=1 @34:3:0-34:3:0
+-STR @34:3:0-34:3:0

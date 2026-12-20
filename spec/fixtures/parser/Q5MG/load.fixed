@@ -1,0 +1,5 @@
+DOC si=1 ei=1 @1:0:1-4:1:0
+  1 MAP style=2 tag=[tag:yaml.org,2002:map] pairs= @1:0:1-3:0:3
+{}
+<<<
+END

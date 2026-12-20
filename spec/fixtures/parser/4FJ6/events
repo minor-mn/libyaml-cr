@@ -1,0 +1,24 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
++SEQ style=2 implicit=1 @4:1:0-5:1:1
++MAP style=2 implicit=1 @8:2:2-8:2:2
++SEQ style=2 implicit=1 @8:2:2-9:2:3
+=VAL style=1 pi=1 qi=0 value=[a] @10:2:4-11:2:5
++SEQ style=2 implicit=1 @13:2:7-14:2:8
++MAP style=2 implicit=1 @15:2:9-15:2:9
++SEQ style=2 implicit=1 @15:2:9-16:2:10
++SEQ style=2 implicit=1 @16:2:10-17:2:11
+=VAL style=1 pi=1 qi=0 value=[b] @17:2:11-18:2:12
+=VAL style=1 pi=1 qi=0 value=[c] @19:2:13-20:2:14
+-SEQ @20:2:14-21:2:15
+-SEQ @21:2:15-22:2:16
+=VAL style=1 pi=1 qi=0 value=[d] @24:2:18-25:2:19
+-MAP @25:2:19-25:2:19
+=VAL style=1 pi=1 qi=0 value=[e] @27:2:21-28:2:22
+-SEQ @28:2:22-29:2:23
+-SEQ @29:2:23-30:2:24
+=VAL style=1 pi=1 qi=0 value=[23] @32:2:26-34:2:28
+-MAP @35:3:0-35:3:0
+-SEQ @35:3:0-36:3:1
+-DOC implicit=1 @37:4:0-37:4:0
+-STR @37:4:0-37:4:0

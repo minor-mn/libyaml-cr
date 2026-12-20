@@ -1,0 +1,2 @@
++STR enc=2 @0:0:0-0:0:0
+ERROR type=2 problem=[incomplete UTF-16 character] offset=10 value=-1

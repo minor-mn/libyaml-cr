@@ -1,0 +1,10 @@
+DOC si=1 ei=1 @0:0:0-55:3:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3, @0:0:0-55:3:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[implicit block key] @0:0:0-18:0:18
+  3 SEQ style=2 tag=[tag:yaml.org,2002:seq] items=4, @21:0:21-54:2:2
+  4 MAP style=2 tag=[tag:yaml.org,2002:map] pairs=5:6, @25:1:2-50:1:27
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[implicit flow key] @25:1:2-42:1:19
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[value] @45:1:22-50:1:27
+implicit block key: [{implicit flow key: value}]
+<<<
+END

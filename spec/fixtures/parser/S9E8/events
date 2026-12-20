@@ -1,0 +1,18 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[sequence] @0:0:0-8:0:8
++SEQ style=1 implicit=1 @10:1:0-11:1:1
+=VAL style=1 pi=1 qi=0 value=[one] @12:1:2-15:1:5
+=VAL style=1 pi=1 qi=0 value=[two] @18:2:2-21:2:5
+-SEQ @22:3:0-22:3:0
+=VAL style=1 pi=1 qi=0 value=[mapping] @22:3:0-29:3:7
++MAP style=1 implicit=1 @33:4:2-33:4:2
+=VAL style=1 pi=1 qi=0 value=[sky] @35:4:4-38:4:7
+=VAL style=1 pi=1 qi=0 value=[blue] @43:5:4-47:5:8
+=VAL style=1 pi=1 qi=0 value=[sea] @50:6:2-53:6:5
+=VAL style=1 pi=1 qi=0 value=[green] @56:6:8-61:6:13
+-MAP @62:7:0-62:7:0
+-MAP @62:7:0-62:7:0
+-DOC implicit=1 @62:7:0-62:7:0
+-STR @62:7:0-62:7:0

@@ -1,0 +1,5 @@
+DOC si=1 ei=1 @0:0:0-16:1:0
+  1 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[2 inline\x09tab] @0:0:0-15:0:15
+"2 inline\ttab"
+<<<
+END

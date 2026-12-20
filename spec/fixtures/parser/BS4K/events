@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[word1] @0:0:0-5:0:5
+-DOC implicit=1 @17:1:0-17:1:0
+ERROR type=4 problem=[did not find expected <document start>] pmark=17:1:0

@@ -1,0 +1,14 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[plain key] @0:0:0-9:0:9
+=VAL style=1 pi=1 qi=0 value=[in-line value] @11:0:11-24:0:24
+=VAL style=1 pi=1 qi=0 value=[] @25:1:0-25:1:0
+=VAL style=1 pi=1 qi=0 value=[] @26:1:1-26:1:1
+=VAL style=3 pi=0 qi=1 value=[quoted key] @40:2:0-52:2:12
++SEQ style=1 implicit=1 @54:3:0-55:3:1
+=VAL style=1 pi=1 qi=0 value=[entry] @56:3:2-61:3:7
+-SEQ @62:4:0-62:4:0
+-MAP @62:4:0-62:4:0
+-DOC implicit=1 @62:4:0-62:4:0
+-STR @62:4:0-62:4:0

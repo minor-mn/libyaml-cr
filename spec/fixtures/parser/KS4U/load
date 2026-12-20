@@ -1,0 +1,6 @@
+DOC si=0 ei=1 @0:0:0-22:4:0
+  1 SEQ style=2 tag=[tag:yaml.org,2002:seq] items=2, @4:1:0-21:3:1
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[sequence item] @6:2:0-19:2:13
+--- [sequence item]
+<<<
+ERROR type=4 problem=[did not find expected <document start>] pmark=22:4:0

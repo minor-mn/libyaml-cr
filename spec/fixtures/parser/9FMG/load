@@ -1,0 +1,22 @@
+DOC si=1 ei=1 @0:0:0-36:6:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3,12:13, @0:0:0-36:6:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[a] @0:0:0-1:0:1
+  3 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=4:5,8:9, @5:1:2-31:5:0
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[b] @5:1:2-6:1:3
+  5 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=6:7, @12:2:4-19:3:2
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[c] @12:2:4-13:2:5
+  7 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[d] @15:2:7-16:2:8
+  8 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[e] @19:3:2-20:3:3
+  9 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=10:11, @26:4:4-31:5:0
+  10 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[f] @26:4:4-27:4:5
+  11 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[g] @29:4:7-30:4:8
+  12 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[h] @31:5:0-32:5:1
+  13 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[i] @34:5:3-35:5:4
+a:
+  b:
+    c: d
+  e:
+    f: g
+h: i
+<<<
+END

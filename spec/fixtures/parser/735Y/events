@@ -1,0 +1,12 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++SEQ style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=3 pi=0 qi=1 value=[flow in block] @4:1:2-19:1:17
+=VAL style=5 pi=0 qi=1 value=[Block scalar\n] @22:2:2-38:4:0
++MAP style=1 implicit=0 tag=[tag:yaml.org,2002:map] @40:4:2-67:5:2
+=VAL style=1 pi=1 qi=0 value=[foo] @67:5:2-70:5:5
+=VAL style=1 pi=1 qi=0 value=[bar] @73:5:8-76:5:11
+-MAP @77:6:0-77:6:0
+-SEQ @77:6:0-77:6:0
+-DOC implicit=1 @77:6:0-77:6:0
+-STR @77:6:0-77:6:0

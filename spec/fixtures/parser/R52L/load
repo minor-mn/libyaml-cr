@@ -1,0 +1,14 @@
+DOC si=0 ei=1 @0:0:0-59:2:0
+  1 MAP style=2 tag=[tag:yaml.org,2002:map] pairs=2:3,9:10, @4:1:0-58:1:54
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[top1] @6:1:2-10:1:6
+  3 SEQ style=2 tag=[tag:yaml.org,2002:seq] items=4,5,8, @12:1:8-42:1:38
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[item1] @13:1:9-18:1:14
+  5 MAP style=2 tag=[tag:yaml.org,2002:map] pairs=6:7, @20:1:16-34:1:30
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[key2] @21:1:17-25:1:21
+  7 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[value2] @27:1:23-33:1:29
+  8 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[item3] @36:1:32-41:1:37
+  9 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[top2] @44:1:40-48:1:44
+  10 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[value2] @50:1:46-56:1:52
+--- {top1: [item1, {key2: value2}, item3], top2: value2}
+<<<
+END

@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
+=VAL style=5 pi=0 qi=1 value=[folded text\n] @4:0:4-22:5:0
+-DOC implicit=1 @22:5:0-22:5:0
+-STR @22:5:0-22:5:0

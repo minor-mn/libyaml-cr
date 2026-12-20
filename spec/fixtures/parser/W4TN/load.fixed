@@ -1,0 +1,14 @@
+DOC si=0 ei=0 version=1.2 @0:0:0-34:3:3
+  1 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[%!PS-Adobe-2.0\n] @14:1:4-31:3:0
+%YAML 1.2
+--- |
+  %!PS-Adobe-2.0
+...
+<<<
+DOC si=0 ei=0 version=1.2 @35:4:0-60:7:3
+  1 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[] @57:7:0-57:7:0
+%YAML 1.2
+---
+...
+<<<
+END

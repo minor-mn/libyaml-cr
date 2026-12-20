@@ -1,0 +1,2 @@
++STR enc=1 @0:0:0-0:0:0
+ERROR type=3 problem=[did not find expected '!'] pmark=7:0:7 context=[while parsing a tag directive] cmark=0:0:0

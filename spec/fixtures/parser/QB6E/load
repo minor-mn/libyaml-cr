@@ -1,0 +1,8 @@
+DOC si=0 ei=1 @0:0:0-20:4:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3, @4:1:0-20:4:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[quoted] @4:1:0-10:1:6
+  3 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[a b c] @12:1:8-19:3:2
+---
+quoted: "a b c"
+<<<
+END

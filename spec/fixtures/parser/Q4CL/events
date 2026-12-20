@@ -1,0 +1,8 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[key1] @0:0:0-4:0:4
+=VAL style=3 pi=0 qi=1 value=[quoted1] @6:0:6-15:0:15
+=VAL style=1 pi=1 qi=0 value=[key2] @16:1:0-20:1:4
+=VAL style=3 pi=0 qi=1 value=[quoted2] @22:1:6-31:1:15
+ERROR type=4 problem=[did not find expected key] pmark=32:1:16 context=[while parsing a block mapping] cmark=0:0:0

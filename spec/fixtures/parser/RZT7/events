@@ -1,0 +1,51 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
++MAP style=1 implicit=1 @4:1:0-4:1:0
+=VAL style=1 pi=1 qi=0 value=[Time] @4:1:0-8:1:4
+=VAL style=1 pi=1 qi=0 value=[2001-11-23 15:01:42 -5] @10:1:6-32:1:28
+=VAL style=1 pi=1 qi=0 value=[User] @33:2:0-37:2:4
+=VAL style=1 pi=1 qi=0 value=[ed] @39:2:6-41:2:8
+=VAL style=1 pi=1 qi=0 value=[Warning] @42:3:0-49:3:7
+=VAL style=1 pi=1 qi=0 value=[This is an error message for the log file] @53:4:2-96:5:18
+-MAP @97:6:0-97:6:0
+-DOC implicit=1 @97:6:0-97:6:0
++DOC implicit=0 @97:6:0-100:6:3
++MAP style=1 implicit=1 @101:7:0-101:7:0
+=VAL style=1 pi=1 qi=0 value=[Time] @101:7:0-105:7:4
+=VAL style=1 pi=1 qi=0 value=[2001-11-23 15:02:31 -5] @107:7:6-129:7:28
+=VAL style=1 pi=1 qi=0 value=[User] @130:8:0-134:8:4
+=VAL style=1 pi=1 qi=0 value=[ed] @136:8:6-138:8:8
+=VAL style=1 pi=1 qi=0 value=[Warning] @139:9:0-146:9:7
+=VAL style=1 pi=1 qi=0 value=[A slightly different error message.] @150:10:2-187:11:10
+-MAP @188:12:0-188:12:0
+-DOC implicit=1 @188:12:0-188:12:0
++DOC implicit=0 @188:12:0-191:12:3
++MAP style=1 implicit=1 @192:13:0-192:13:0
+=VAL style=1 pi=1 qi=0 value=[Date] @192:13:0-196:13:4
+=VAL style=1 pi=1 qi=0 value=[2001-11-23 15:03:17 -5] @198:13:6-220:13:28
+=VAL style=1 pi=1 qi=0 value=[User] @221:14:0-225:14:4
+=VAL style=1 pi=1 qi=0 value=[ed] @227:14:6-229:14:8
+=VAL style=1 pi=1 qi=0 value=[Fatal] @230:15:0-235:15:5
+=VAL style=1 pi=1 qi=0 value=[Unknown variable "bar"] @239:16:2-261:16:24
+=VAL style=1 pi=1 qi=0 value=[Stack] @262:17:0-267:17:5
++SEQ style=1 implicit=1 @271:18:2-271:18:2
++MAP style=1 implicit=1 @273:18:4-273:18:4
+=VAL style=1 pi=1 qi=0 value=[file] @273:18:4-277:18:8
+=VAL style=1 pi=1 qi=0 value=[TopClass.py] @279:18:10-290:18:21
+=VAL style=1 pi=1 qi=0 value=[line] @295:19:4-299:19:8
+=VAL style=1 pi=1 qi=0 value=[23] @301:19:10-303:19:12
+=VAL style=1 pi=1 qi=0 value=[code] @308:20:4-312:20:8
+=VAL style=4 pi=0 qi=1 value=[x = MoreObject("345\\n")\n] @314:20:10-346:22:0
+-MAP @348:22:2-348:22:2
++MAP style=1 implicit=1 @350:22:4-350:22:4
+=VAL style=1 pi=1 qi=0 value=[file] @350:22:4-354:22:8
+=VAL style=1 pi=1 qi=0 value=[MoreClass.py] @356:22:10-368:22:22
+=VAL style=1 pi=1 qi=0 value=[line] @373:23:4-377:23:8
+=VAL style=1 pi=1 qi=0 value=[58] @379:23:10-381:23:12
+=VAL style=1 pi=1 qi=0 value=[code] @386:24:4-390:24:8
+=VAL style=4 pi=0 qi=1 value=[foo = bar] @392:24:10-411:26:0
+-MAP @411:26:0-411:26:0
+-SEQ @411:26:0-411:26:0
+-MAP @411:26:0-411:26:0
+-DOC implicit=1 @411:26:0-411:26:0
+-STR @411:26:0-411:26:0

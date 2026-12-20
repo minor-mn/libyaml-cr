@@ -1,0 +1,8 @@
+DOC si=0 ei=1 handle=[!e!] prefix=[tag:example.com,2000:app/] @0:0:0-54:3:0
+  1 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=2, @39:2:0-54:3:0
+  2 SCALAR style=3 tag=[tag:example.com,2000:app/foo] value=[bar] @41:2:2-53:2:14
+%TAG !e! tag:example.com,2000:app/
+---
+- !e!foo "bar"
+<<<
+END

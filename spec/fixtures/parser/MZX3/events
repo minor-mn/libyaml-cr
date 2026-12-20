@@ -1,0 +1,11 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++SEQ style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[plain] @2:0:2-7:0:7
+=VAL style=3 pi=0 qi=1 value=[double quoted] @10:1:2-25:1:17
+=VAL style=2 pi=0 qi=1 value=[single quoted] @28:2:2-43:2:17
+=VAL style=5 pi=0 qi=1 value=[block\n] @46:3:2-56:5:0
+=VAL style=1 pi=1 qi=0 value=[plain again] @58:5:2-69:5:13
+-SEQ @70:6:0-70:6:0
+-DOC implicit=1 @70:6:0-70:6:0
+-STR @70:6:0-70:6:0

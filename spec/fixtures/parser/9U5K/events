@@ -1,0 +1,24 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
++SEQ style=1 implicit=1 @25:2:0-25:2:0
++MAP style=1 implicit=1 @27:2:2-27:2:2
+=VAL style=1 pi=1 qi=0 value=[item] @27:2:2-31:2:6
+=VAL style=1 pi=1 qi=0 value=[Super Hoop] @37:2:12-47:2:22
+=VAL style=1 pi=1 qi=0 value=[quantity] @50:3:2-58:3:10
+=VAL style=1 pi=1 qi=0 value=[1] @60:3:12-61:3:13
+-MAP @62:4:0-62:4:0
++MAP style=1 implicit=1 @64:4:2-64:4:2
+=VAL style=1 pi=1 qi=0 value=[item] @64:4:2-68:4:6
+=VAL style=1 pi=1 qi=0 value=[Basketball] @74:4:12-84:4:22
+=VAL style=1 pi=1 qi=0 value=[quantity] @87:5:2-95:5:10
+=VAL style=1 pi=1 qi=0 value=[4] @97:5:12-98:5:13
+-MAP @99:6:0-99:6:0
++MAP style=1 implicit=1 @101:6:2-101:6:2
+=VAL style=1 pi=1 qi=0 value=[item] @101:6:2-105:6:6
+=VAL style=1 pi=1 qi=0 value=[Big Shoes] @111:6:12-120:6:21
+=VAL style=1 pi=1 qi=0 value=[quantity] @123:7:2-131:7:10
+=VAL style=1 pi=1 qi=0 value=[1] @133:7:12-134:7:13
+-MAP @135:8:0-135:8:0
+-SEQ @135:8:0-135:8:0
+-DOC implicit=1 @135:8:0-135:8:0
+-STR @135:8:0-135:8:0

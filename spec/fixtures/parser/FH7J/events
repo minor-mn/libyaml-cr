@@ -1,0 +1,17 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++SEQ style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=0 qi=0 tag=[tag:yaml.org,2002:str] value=[] @2:0:2-7:0:7
++MAP style=1 implicit=1 @12:2:2-12:2:2
+=VAL style=1 pi=0 qi=0 tag=[tag:yaml.org,2002:null] value=[] @12:2:2-18:2:8
+=VAL style=1 pi=1 qi=0 value=[a] @21:2:11-22:2:12
+=VAL style=1 pi=1 qi=0 value=[b] @25:3:2-26:3:3
+=VAL style=1 pi=0 qi=0 tag=[tag:yaml.org,2002:str] value=[] @28:3:5-33:3:10
+-MAP @34:4:0-34:4:0
++MAP style=1 implicit=1 @36:4:2-36:4:2
+=VAL style=1 pi=0 qi=0 tag=[tag:yaml.org,2002:str] value=[] @36:4:2-41:4:7
+=VAL style=1 pi=0 qi=0 tag=[tag:yaml.org,2002:null] value=[] @44:4:10-50:4:16
+-MAP @51:5:0-51:5:0
+-SEQ @51:5:0-51:5:0
+-DOC implicit=1 @51:5:0-51:5:0
+-STR @51:5:0-51:5:0

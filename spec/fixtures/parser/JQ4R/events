@@ -1,0 +1,14 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[block sequence] @0:0:0-14:0:14
++SEQ style=1 implicit=1 @18:1:2-18:1:2
+=VAL style=1 pi=1 qi=0 value=[one] @20:1:4-23:1:7
++MAP style=1 implicit=1 @28:2:4-28:2:4
+=VAL style=1 pi=1 qi=0 value=[two] @28:2:4-31:2:7
+=VAL style=1 pi=1 qi=0 value=[three] @34:2:10-39:2:15
+-MAP @40:3:0-40:3:0
+-SEQ @40:3:0-40:3:0
+-MAP @40:3:0-40:3:0
+-DOC implicit=1 @40:3:0-40:3:0
+-STR @40:3:0-40:3:0

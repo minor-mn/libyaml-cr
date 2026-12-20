@@ -1,0 +1,14 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
++SEQ style=1 implicit=1 @4:1:0-4:1:0
++MAP style=2 implicit=1 @6:1:2-7:1:3
+=VAL style=1 pi=1 qi=0 value=[single line] @8:1:4-19:1:15
+=VAL style=1 pi=1 qi=0 value=[value] @21:1:17-26:1:22
+-MAP @26:1:22-27:1:23
++MAP style=2 implicit=1 @30:2:2-31:2:3
+=VAL style=1 pi=1 qi=0 value=[multi line] @32:2:4-44:3:6
+=VAL style=1 pi=1 qi=0 value=[value] @46:3:8-51:3:13
+-MAP @51:3:13-52:3:14
+-SEQ @53:4:0-53:4:0
+-DOC implicit=1 @53:4:0-53:4:0
+-STR @53:4:0-53:4:0

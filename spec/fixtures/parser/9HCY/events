@@ -1,0 +1,8 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
+=VAL style=3 pi=0 qi=0 tag=[!foo] value=[bar] @0:0:0-10:0:10
+-DOC implicit=1 @11:1:0-11:1:0
++DOC implicit=0 handle=[!] prefix=[tag:example.com,2000:app/] @11:1:0-47:2:3
+=VAL style=3 pi=0 qi=0 tag=[tag:example.com,2000:app/foo] value=[bar] @48:3:0-58:3:10
+-DOC implicit=1 @59:4:0-59:4:0
+-STR @59:4:0-59:4:0

@@ -1,0 +1,27 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++SEQ style=1 implicit=1 @0:0:0-0:0:0
++SEQ style=2 implicit=1 @2:0:2-3:0:3
++MAP style=2 implicit=1 @4:0:4-4:0:4
+=VAL style=1 pi=1 qi=0 value=[YAML] @4:0:4-8:0:8
+=VAL style=1 pi=1 qi=0 value=[separate] @11:0:11-19:0:19
+-MAP @20:0:20-20:0:20
+-SEQ @20:0:20-21:0:21
++SEQ style=2 implicit=1 @24:1:2-25:1:3
++MAP style=2 implicit=1 @26:1:4-26:1:4
+=VAL style=3 pi=0 qi=1 value=[JSON like] @26:1:4-37:1:15
+=VAL style=1 pi=1 qi=0 value=[adjacent] @38:1:16-46:1:24
+-MAP @47:1:25-47:1:25
+-SEQ @47:1:25-48:1:26
++SEQ style=2 implicit=1 @51:2:2-52:2:3
++MAP style=2 implicit=1 @53:2:4-53:2:4
++MAP style=2 implicit=1 @53:2:4-54:2:5
+=VAL style=1 pi=1 qi=0 value=[JSON] @54:2:5-58:2:9
+=VAL style=1 pi=1 qi=0 value=[like] @60:2:11-64:2:15
+-MAP @64:2:15-65:2:16
+=VAL style=1 pi=1 qi=0 value=[adjacent] @66:2:17-74:2:25
+-MAP @75:2:26-75:2:26
+-SEQ @75:2:26-76:2:27
+-SEQ @77:3:0-77:3:0
+-DOC implicit=1 @77:3:0-77:3:0
+-STR @77:3:0-77:3:0

@@ -1,0 +1,6 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=3 pi=0 qi=1 value=[a\nb] @0:0:0-6:0:6
+=VAL style=1 pi=1 qi=0 value=[1] @8:0:8-9:0:9
+ERROR type=3 problem=[could not find expected ':'] pmark=16:2:3 context=[while scanning a simple key] cmark=10:1:0

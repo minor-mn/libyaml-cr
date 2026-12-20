@@ -1,0 +1,18 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++SEQ style=1 implicit=1 @0:0:0-0:0:0
++SEQ style=2 implicit=1 @2:0:2-3:0:3
++MAP style=2 implicit=1 @4:0:4-4:0:4
+=VAL style=1 pi=1 qi=0 value=[] @4:0:4-4:0:4
+=VAL style=1 pi=1 qi=0 value=[empty key] @6:0:6-15:0:15
+-MAP @16:0:16-16:0:16
+-SEQ @16:0:16-17:0:17
++SEQ style=2 implicit=1 @20:1:2-21:1:3
++MAP style=2 implicit=1 @21:1:3-21:1:3
+=VAL style=1 pi=1 qi=0 value=[] @21:1:3-21:1:3
+=VAL style=1 pi=1 qi=0 value=[another empty key] @23:1:5-40:1:22
+-MAP @40:1:22-40:1:22
+-SEQ @40:1:22-41:1:23
+-SEQ @42:2:0-42:2:0
+-DOC implicit=1 @42:2:0-42:2:0
+-STR @42:2:0-42:2:0

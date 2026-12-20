@@ -1,0 +1,8 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=2 pi=0 qi=1 value=[foo: bar\\] @0:0:0-11:0:11
+=VAL style=1 pi=1 qi=0 value=[baz'] @13:0:13-17:0:17
+-MAP @18:1:0-18:1:0
+-DOC implicit=1 @18:1:0-18:1:0
+-STR @18:1:0-18:1:0

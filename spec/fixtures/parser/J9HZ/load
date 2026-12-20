@@ -1,0 +1,19 @@
+DOC si=0 ei=1 @0:0:0-115:8:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3,6:7, @4:1:0-115:8:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[hr] @4:1:0-6:1:2
+  3 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=4,5, @28:2:2-58:4:0
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Mark McGwire] @30:2:4-42:2:16
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Sammy Sosa] @47:3:4-57:3:14
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[rbi] @58:4:0-61:4:3
+  7 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=8,9, @86:6:2-115:8:0
+  8 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Sammy Sosa] @88:6:4-98:6:14
+  9 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Ken Griffey] @103:7:4-114:7:15
+---
+hr:
+- Mark McGwire
+- Sammy Sosa
+rbi:
+- Sammy Sosa
+- Ken Griffey
+<<<
+END

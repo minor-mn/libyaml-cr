@@ -1,0 +1,16 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
++MAP style=1 implicit=1 @4:1:0-4:1:0
+=VAL style=1 pi=1 qi=0 value=[hr] @4:1:0-6:1:2
++SEQ style=1 implicit=1 @28:2:2-28:2:2
+=VAL style=1 pi=1 qi=0 value=[Mark McGwire] @30:2:4-42:2:16
+=VAL style=1 pi=1 qi=0 value=[Sammy Sosa] @47:3:4-57:3:14
+-SEQ @58:4:0-58:4:0
+=VAL style=1 pi=1 qi=0 value=[rbi] @58:4:0-61:4:3
++SEQ style=1 implicit=1 @86:6:2-86:6:2
+=VAL style=1 pi=1 qi=0 value=[Sammy Sosa] @88:6:4-98:6:14
+=VAL style=1 pi=1 qi=0 value=[Ken Griffey] @103:7:4-114:7:15
+-SEQ @115:8:0-115:8:0
+-MAP @115:8:0-115:8:0
+-DOC implicit=1 @115:8:0-115:8:0
+-STR @115:8:0-115:8:0

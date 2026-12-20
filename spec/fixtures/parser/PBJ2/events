@@ -1,0 +1,18 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[american] @0:0:0-8:0:8
++SEQ style=1 implicit=1 @12:1:2-12:1:2
+=VAL style=1 pi=1 qi=0 value=[Boston Red Sox] @14:1:4-28:1:18
+=VAL style=1 pi=1 qi=0 value=[Detroit Tigers] @33:2:4-47:2:18
+=VAL style=1 pi=1 qi=0 value=[New York Yankees] @52:3:4-68:3:20
+-SEQ @69:4:0-69:4:0
+=VAL style=1 pi=1 qi=0 value=[national] @69:4:0-77:4:8
++SEQ style=1 implicit=1 @81:5:2-81:5:2
+=VAL style=1 pi=1 qi=0 value=[New York Mets] @83:5:4-96:5:17
+=VAL style=1 pi=1 qi=0 value=[Chicago Cubs] @101:6:4-113:6:16
+=VAL style=1 pi=1 qi=0 value=[Atlanta Braves] @118:7:4-132:7:18
+-SEQ @133:8:0-133:8:0
+-MAP @133:8:0-133:8:0
+-DOC implicit=1 @133:8:0-133:8:0
+-STR @133:8:0-133:8:0

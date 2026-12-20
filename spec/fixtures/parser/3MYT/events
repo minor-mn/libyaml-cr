@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
+=VAL style=1 pi=1 qi=0 value=[k:#foo &a !t s] @4:1:0-19:2:8
+-DOC implicit=1 @20:3:0-20:3:0
+-STR @20:3:0-20:3:0

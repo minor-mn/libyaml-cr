@@ -1,0 +1,5 @@
+DOC si=1 ei=1 @0:0:0-63:5:0
+  1 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[folded to a space,\nto a line feed, or \x09 \x09non-content] @0:0:0-62:4:16
+"folded to a space,\nto a line feed, or \t \tnon-content"
+<<<
+END

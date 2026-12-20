@@ -1,0 +1,6 @@
+DOC si=1 ei=1 @0:0:0-37:2:0
+  1 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=2, @0:0:0-37:2:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[single multiline - sequence entry] @2:0:2-36:1:17
+- single multiline - sequence entry
+<<<
+END

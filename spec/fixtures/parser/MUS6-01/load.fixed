@@ -1,0 +1,6 @@
+DOC si=0 ei=1 version=1.2 @0:0:0-14:2:0
+  1 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[] @14:2:0-14:2:0
+%YAML 1.2
+---
+<<<
+ERROR type=4 problem=[did not find expected <document end>] pmark=14:2:0

@@ -1,0 +1,22 @@
+DOC si=0 ei=1 @0:0:0-58:6:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3,10:11,12:13, @4:1:0-58:6:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[nested sequences] @4:1:0-20:1:16
+  3 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=4,7, @22:2:0-40:4:0
+  4 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=5, @24:2:2-31:3:0
+  5 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=6, @26:2:4-31:3:0
+  6 SEQ style=2 tag=[tag:yaml.org,2002:seq] items= @28:2:6-30:2:8
+  7 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=8, @33:3:2-40:4:0
+  8 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=9, @35:3:4-40:4:0
+  9 MAP style=2 tag=[tag:yaml.org,2002:map] pairs= @37:3:6-39:3:8
+  10 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[key1] @40:4:0-44:4:4
+  11 SEQ style=2 tag=[tag:yaml.org,2002:seq] items= @46:4:6-48:4:8
+  12 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[key2] @49:5:0-53:5:4
+  13 MAP style=2 tag=[tag:yaml.org,2002:map] pairs= @55:5:6-57:5:8
+---
+nested sequences:
+- - - []
+- - - {}
+key1: []
+key2: {}
+<<<
+END

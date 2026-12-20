@@ -1,0 +1,17 @@
+DOC si=0 ei=1 @254:7:0-318:11:0
+  1 SEQ style=1 tag=[tag:yaml.org,2002:omap] items=2,5,8, @258:7:4-318:11:0
+  2 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=3:4, @267:8:2-284:9:0
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Mark McGwire] @267:8:2-279:8:14
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[65] @281:8:16-283:8:18
+  5 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=6:7, @286:9:2-301:10:0
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Sammy Sosa] @286:9:2-296:9:12
+  7 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[63] @298:9:14-300:9:16
+  8 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=9:10, @303:10:2-318:11:0
+  9 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Ken Griffy] @303:10:2-313:10:12
+  10 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[58] @315:10:14-317:10:16
+--- !!omap
+- Mark McGwire: 65
+- Sammy Sosa: 63
+- Ken Griffy: 58
+<<<
+END

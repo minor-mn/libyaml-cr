@@ -1,0 +1,4 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
++SEQ style=2 implicit=1 @4:1:0-5:1:1
+ERROR type=4 problem=[did not find expected node content] pmark=6:1:2 context=[while parsing a flow node] cmark=6:1:2

@@ -1,0 +1,8 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[a] @0:0:0-1:0:1
++SEQ style=2 implicit=1 @3:0:3-4:0:4
+-SEQ @5:1:0-6:1:1
+=VAL style=1 pi=1 qi=0 value=[b] @7:2:0-8:2:1
+ERROR type=4 problem=[did not find expected node content] pmark=10:2:3 context=[while parsing a block node] cmark=10:2:3

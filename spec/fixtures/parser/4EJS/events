@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
++MAP style=1 implicit=1 @4:1:0-4:1:0
+=VAL style=1 pi=1 qi=0 value=[a] @4:1:0-5:1:1
+ERROR type=3 problem=[found character that cannot start any token] pmark=7:2:0 context=[while scanning for the next token] cmark=7:2:0

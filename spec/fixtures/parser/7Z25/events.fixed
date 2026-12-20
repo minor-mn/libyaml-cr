@@ -1,0 +1,11 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
+=VAL style=1 pi=1 qi=0 value=[scalar1] @4:1:0-11:1:7
+-DOC implicit=0 @12:2:0-15:2:3
++DOC implicit=1 @16:3:0-16:3:0
++MAP style=1 implicit=1 @16:3:0-16:3:0
+=VAL style=1 pi=1 qi=0 value=[key] @16:3:0-19:3:3
+=VAL style=1 pi=1 qi=0 value=[value] @21:3:5-26:3:10
+-MAP @27:4:0-27:4:0
+-DOC implicit=1 @27:4:0-27:4:0
+-STR @27:4:0-27:4:0

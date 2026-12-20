@@ -1,0 +1,4 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[this is invalid] @0:0:0-18:2:9
+ERROR type=3 problem=[mapping values are not allowed in this context] pmark=18:2:9

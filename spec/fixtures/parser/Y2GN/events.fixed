@@ -1,0 +1,8 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
++MAP style=1 implicit=1 @4:1:0-4:1:0
+=VAL style=1 pi=1 qi=0 value=[key] @4:1:0-7:1:3
+=VAL style=1 pi=1 qi=0 anchor=[an:chor] value=[value] @9:1:5-23:1:19
+-MAP @24:2:0-24:2:0
+-DOC implicit=1 @24:2:0-24:2:0
+-STR @24:2:0-24:2:0

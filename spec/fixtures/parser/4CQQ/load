@@ -1,0 +1,10 @@
+DOC si=1 ei=1 @0:0:0-93:6:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3,4:5, @0:0:0-93:6:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[plain] @0:0:0-5:0:5
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[This unquoted scalar spans many lines.] @9:1:2-49:2:19
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[quoted] @51:4:0-57:4:6
+  5 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[So does this quoted scalar.\n] @59:4:8-92:5:19
+plain: This unquoted scalar spans many lines.
+quoted: "So does this quoted scalar.\n"
+<<<
+END

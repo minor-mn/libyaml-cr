@@ -1,0 +1,9 @@
+DOC si=0 ei=1 @0:0:0-20:2:0
+  1 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[quoted string] @4:0:4-19:1:7
+--- "quoted string"
+<<<
+DOC si=0 ei=1 @20:2:0-34:3:0
+  1 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[foo] @24:2:4-33:2:13
+--- foo
+<<<
+END

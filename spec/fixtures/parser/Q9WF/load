@@ -1,0 +1,17 @@
+DOC si=1 ei=1 @0:0:0-97:6:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:7, @0:0:0-97:6:0
+  2 MAP style=2 tag=[tag:yaml.org,2002:map] pairs=3:4,5:6, @0:0:0-28:0:28
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[first] @2:0:2-7:0:7
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Sammy] @9:0:9-14:0:14
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[last] @16:0:16-20:0:20
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Sosa] @22:0:22-26:0:26
+  7 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=8:9,10:11, @46:2:2-97:6:0
+  8 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[hr] @46:2:2-48:2:4
+  9 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[65] @68:3:5-70:3:7
+  10 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[avg] @73:4:2-76:4:5
+  11 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[0.278] @91:5:3-96:5:8
+? {first: Sammy, last: Sosa}
+: hr: 65
+  avg: 0.278
+<<<
+END

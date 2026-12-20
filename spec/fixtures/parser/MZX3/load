@@ -1,0 +1,15 @@
+DOC si=1 ei=1 @0:0:0-70:6:0
+  1 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=2,3,4,5,6, @0:0:0-70:6:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[plain] @2:0:2-7:0:7
+  3 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[double quoted] @10:1:2-25:1:17
+  4 SCALAR style=2 tag=[tag:yaml.org,2002:str] value=[single quoted] @28:2:2-43:2:17
+  5 SCALAR style=5 tag=[tag:yaml.org,2002:str] value=[block\n] @46:3:2-56:5:0
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[plain again] @58:5:2-69:5:13
+- plain
+- "double quoted"
+- 'single quoted'
+- >
+  block
+- plain again
+<<<
+END

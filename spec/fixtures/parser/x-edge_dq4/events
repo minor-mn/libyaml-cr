@@ -1,0 +1,2 @@
++STR enc=1 @0:0:0-0:0:0
+ERROR type=3 problem=[found invalid Unicode character escape code] pmark=3:0:3 context=[while parsing a quoted scalar] cmark=0:0:0

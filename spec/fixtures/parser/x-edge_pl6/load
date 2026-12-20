@@ -1,0 +1,9 @@
+DOC si=1 ei=1 @0:0:0-2:1:0
+  1 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[a] @0:0:0-1:0:1
+a
+<<<
+DOC si=0 ei=1 @2:1:0-8:2:0
+  1 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[b] @6:1:4-7:1:5
+--- b
+<<<
+END

@@ -1,0 +1,2 @@
++STR enc=1 @0:0:0-0:0:0
+ERROR type=3 problem=[found unexpected document indicator] pmark=3:1:0 context=[while scanning a quoted scalar] cmark=0:0:0

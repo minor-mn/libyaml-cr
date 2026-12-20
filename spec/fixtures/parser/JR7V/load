@@ -1,0 +1,30 @@
+DOC si=1 ei=1 @0:0:0-128:8:0
+  1 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=2,3,4,7,9,11,14,17, @0:0:0-128:8:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[a?string] @2:0:2-10:0:10
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[another ? string] @13:1:2-29:1:18
+  4 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=5:6, @32:2:2-44:3:0
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[key] @32:2:2-35:2:5
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[value?] @37:2:7-43:2:13
+  7 SEQ style=2 tag=[tag:yaml.org,2002:seq] items=8, @46:3:2-56:3:12
+  8 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[a?string] @47:3:3-55:3:11
+  9 SEQ style=2 tag=[tag:yaml.org,2002:seq] items=10, @59:4:2-77:4:20
+  10 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[another ? string] @60:4:3-76:4:19
+  11 MAP style=2 tag=[tag:yaml.org,2002:map] pairs=12:13, @80:5:2-94:5:16
+  12 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[key] @81:5:3-84:5:6
+  13 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[value?] @86:5:8-92:5:14
+  14 MAP style=2 tag=[tag:yaml.org,2002:map] pairs=15:16, @97:6:2-110:6:15
+  15 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[key] @98:6:3-101:6:6
+  16 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[value?] @103:6:8-109:6:14
+  17 MAP style=2 tag=[tag:yaml.org,2002:map] pairs=18:19, @113:7:2-127:7:16
+  18 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[key?] @114:7:3-118:7:7
+  19 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[value] @120:7:9-125:7:14
+- a?string
+- another ? string
+- key: value?
+- ['a?string']
+- ['another ? string']
+- {key: 'value?'}
+- {key: 'value?'}
+- {'key?': value}
+<<<
+END

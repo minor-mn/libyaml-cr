@@ -1,0 +1,22 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
++SEQ style=1 implicit=1 @2:0:2-2:0:2
+=VAL style=1 pi=1 qi=0 value=[Detroit Tigers] @4:0:4-18:0:18
+=VAL style=1 pi=1 qi=0 value=[Chicago cubs] @23:1:4-35:1:16
+-SEQ @36:2:0-36:2:0
++SEQ style=1 implicit=1 @40:3:2-40:3:2
+=VAL style=1 pi=1 qi=0 value=[2001-07-23] @42:3:4-52:3:14
+-SEQ @54:5:0-54:5:0
++SEQ style=2 implicit=1 @56:5:2-57:5:3
+=VAL style=1 pi=1 qi=0 value=[New York Yankees] @58:5:4-74:5:20
+=VAL style=1 pi=1 qi=0 value=[Atlanta Braves] @80:6:4-94:6:18
+-SEQ @95:6:19-96:6:20
++SEQ style=2 implicit=1 @99:7:2-100:7:3
+=VAL style=1 pi=1 qi=0 value=[2001-07-02] @101:7:4-111:7:14
+=VAL style=1 pi=1 qi=0 value=[2001-08-12] @113:7:16-123:7:26
+=VAL style=1 pi=1 qi=0 value=[2001-08-14] @129:8:4-139:8:14
+-SEQ @140:8:15-141:8:16
+-MAP @142:9:0-142:9:0
+-DOC implicit=1 @142:9:0-142:9:0
+-STR @142:9:0-142:9:0

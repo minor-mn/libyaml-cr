@@ -1,0 +1,11 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++SEQ style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=3 pi=0 qi=0 tag=[tag:yaml.org,2002:str] value=[a] @2:0:2-11:0:11
+=VAL style=2 pi=0 qi=1 value=[b] @14:1:2-17:1:5
+=VAL style=3 pi=0 qi=1 anchor=[anchor] value=[c] @20:2:2-31:2:13
+=ALI anchor=[anchor] @34:3:2-41:3:9
+=VAL style=1 pi=0 qi=0 tag=[tag:yaml.org,2002:str] value=[] @44:4:2-49:4:7
+-SEQ @50:5:0-50:5:0
+-DOC implicit=1 @50:5:0-50:5:0
+-STR @50:5:0-50:5:0

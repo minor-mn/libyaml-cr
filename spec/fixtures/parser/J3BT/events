@@ -1,0 +1,10 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @18:1:0-18:1:0
++MAP style=1 implicit=1 @18:1:0-18:1:0
+=VAL style=1 pi=1 qi=0 value=[quoted] @18:1:0-24:1:6
+=VAL style=3 pi=0 qi=1 value=[Quoted \x09] @26:1:8-36:1:18
+=VAL style=1 pi=1 qi=0 value=[block] @37:2:0-42:2:5
+=VAL style=4 pi=0 qi=1 value=[void main() {\n\x09printf("Hello, world!\\n");\n}\n] @44:2:7-96:6:0
+-MAP @96:6:0-96:6:0
+-DOC implicit=1 @96:6:0-96:6:0
+-STR @96:6:0-96:6:0

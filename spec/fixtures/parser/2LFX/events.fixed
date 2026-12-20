@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @66:2:0-69:2:3
+=VAL style=3 pi=0 qi=1 value=[foo] @70:3:0-75:3:5
+-DOC implicit=1 @76:4:0-76:4:0
+-STR @76:4:0-76:4:0

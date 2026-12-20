@@ -1,0 +1,35 @@
+DOC si=1 ei=1 @0:0:0-193:12:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3,6:7,10:11,13:14,16:17,18:19, @0:0:0-193:12:0
+  2 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[top1] @0:0:0-6:0:6
+  3 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=4:5, @12:1:2-37:2:0
+  4 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[key1] @12:1:2-18:1:8
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[scalar1] @21:1:11-36:1:26
+  6 SCALAR style=2 tag=[tag:yaml.org,2002:str] value=[top2] @37:2:0-43:2:6
+  7 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=8:9, @49:3:2-74:4:0
+  8 SCALAR style=2 tag=[tag:yaml.org,2002:str] value=[key2] @49:3:2-55:3:8
+  9 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[scalar2] @58:3:11-73:3:26
+  10 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[top3] @74:4:0-78:4:4
+  11 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=5:12, @80:4:6-108:6:0
+  12 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[scalar3] @100:5:12-107:5:19
+  13 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[top4] @108:6:0-112:6:4
+  14 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=9:15, @117:7:2-135:8:0
+  15 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[scalar4] @127:7:12-134:7:19
+  16 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[top5] @135:8:0-139:8:4
+  17 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[scalar5] @150:9:2-157:9:9
+  18 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[top6] @158:10:0-162:10:4
+  19 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=20:21, @167:11:2-193:12:0
+  20 SCALAR style=2 tag=[tag:yaml.org,2002:str] value=[key6] @167:11:2-182:11:17
+  21 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[scalar6] @185:11:20-192:11:27
+"top1":
+  "key1": &id001 scalar1
+'top2':
+  'key2': &id002 scalar2
+top3:
+  *id001 : scalar3
+top4:
+  *id002 : scalar4
+top5: scalar5
+top6:
+  'key6': scalar6
+<<<
+END

@@ -1,0 +1,6 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++SEQ style=1 implicit=1 @0:0:0-0:0:0
++SEQ style=1 implicit=1 @2:0:2-2:0:2
+=VAL style=3 pi=0 qi=1 value=[bar bar] @4:0:4-13:1:4
+ERROR type=3 problem=[mapping values are not allowed in this context] pmark=13:1:4

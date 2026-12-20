@@ -1,0 +1,20 @@
+DOC si=1 ei=1 @0:0:0-18:1:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3, @0:0:0-18:1:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Mapping] @0:0:0-7:0:7
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Document] @9:0:9-17:0:17
+Mapping: Document
+<<<
+DOC si=0 ei=0 @18:1:0-33:3:3
+  1 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[] @30:3:0-30:3:0
+---
+...
+<<<
+DOC si=0 ei=1 version=1.2 @34:4:0-62:7:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3, @48:6:0-62:7:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[matches %] @48:6:0-57:6:9
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[20] @59:6:11-61:6:13
+%YAML 1.2
+---
+matches %: 20
+<<<
+END

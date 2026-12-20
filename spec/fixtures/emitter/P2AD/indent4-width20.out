@@ -1,0 +1,9 @@
+- |
+    literal
+- >4
+     folded
+- |+
+    keep
+
+- >4-
+     strip

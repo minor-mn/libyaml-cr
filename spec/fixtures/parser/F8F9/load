@@ -1,0 +1,18 @@
+DOC si=1 ei=1 @23:2:0-152:19:0
+  1 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=2:3,4:5,6:7, @23:2:0-152:19:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[strip] @23:2:0-28:2:5
+  3 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[# text] @30:2:7-45:5:0
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[clip] @68:8:0-72:8:4
+  5 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[# text\n] @74:8:6-87:11:0
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[keep] @110:14:0-114:14:4
+  7 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[# text\n\n] @116:14:6-129:17:0
+strip: |-
+  # text
+clip: |
+  # text
+keep: |+
+  # text
+
+<<<
+END
+...

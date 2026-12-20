@@ -1,0 +1,10 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++SEQ style=2 implicit=1 @0:0:0-1:0:1
++MAP style=2 implicit=1 @2:1:0-3:1:1
+=VAL style=1 pi=1 qi=0 value=[foo bar] @4:1:2-12:2:4
+=VAL style=1 pi=1 qi=0 value=[baz] @15:2:7-18:2:10
+-MAP @19:3:0-19:3:0
+-SEQ @19:3:0-20:3:1
+-DOC implicit=1 @21:4:0-21:4:0
+-STR @21:4:0-21:4:0

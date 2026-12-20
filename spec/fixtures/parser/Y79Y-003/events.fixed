@@ -1,0 +1,4 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++SEQ style=1 implicit=1 @0:0:0-0:0:0
+ERROR type=3 problem=[found a line that is not indented enough] pmark=5:1:1 context=[while scanning a flow collection] cmark=5:1:1

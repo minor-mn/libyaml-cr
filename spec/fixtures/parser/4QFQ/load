@@ -1,0 +1,18 @@
+DOC si=1 ei=1 @0:0:0-66:10:0
+  1 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=2,3,4,5, @0:0:0-66:10:0
+  2 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[detected\n] @2:0:2-14:2:0
+  3 SCALAR style=5 tag=[tag:yaml.org,2002:str] value=[\n\n# detected\n] @16:2:2-36:6:0
+  4 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[ explicit\n] @38:6:2-52:8:0
+  5 SCALAR style=5 tag=[tag:yaml.org,2002:str] value=[detected\n] @54:8:2-66:10:0
+- |
+  detected
+- >2
+
+
+  # detected
+- |2
+   explicit
+- >
+  detected
+<<<
+END

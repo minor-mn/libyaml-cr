@@ -1,0 +1,8 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
++MAP style=1 implicit=1 @4:1:0-4:1:0
+=VAL style=1 pi=1 qi=0 value=[wanted] @4:1:0-10:1:6
+=VAL style=1 pi=1 qi=0 value=[love ♥ and peace ☮] @12:1:8-30:1:26
+-MAP @31:2:0-31:2:0
+-DOC implicit=1 @31:2:0-31:2:0
+-STR @31:2:0-31:2:0

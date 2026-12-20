@@ -1,0 +1,13 @@
+DOC si=1 ei=1 @0:0:0-77:6:0
+  1 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=2,3,4, @0:0:0-77:6:0
+  2 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[flow in block] @4:1:2-19:1:17
+  3 SCALAR style=5 tag=[tag:yaml.org,2002:str] value=[Block scalar\n] @22:2:2-38:4:0
+  4 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=5:6, @40:4:2-77:6:0
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[foo] @67:5:2-70:5:5
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[bar] @73:5:8-76:5:11
+- "flow in block"
+- >
+  Block scalar
+- foo: bar
+<<<
+END

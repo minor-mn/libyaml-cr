@@ -1,0 +1,7 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++SEQ style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 value=[single multiline - sequence entry] @2:0:2-36:1:17
+-SEQ @37:2:0-37:2:0
+-DOC implicit=1 @37:2:0-37:2:0
+-STR @37:2:0-37:2:0

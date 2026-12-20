@@ -1,0 +1,77 @@
+DOC si=0 ei=1 @0:0:0-644:29:0
+  1 MAP style=1 tag=[tag:clarkevans.com,2002:invoice] pairs=2:3,4:5,6:7,22:7,23:24,43:44,45:46,47:48, @4:0:4-644:29:0
+  2 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[invoice] @39:1:0-46:1:7
+  3 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[34843] @48:1:9-53:1:14
+  4 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[date] @54:2:0-58:2:4
+  5 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[2001-01-23] @63:2:9-73:2:19
+  6 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[bill-to] @74:3:0-81:3:7
+  7 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=8:9,10:11,12:13, @83:3:9-283:13:0
+  8 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[given] @94:4:4-99:4:9
+  9 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Chris] @103:4:13-108:4:18
+  10 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[family] @113:5:4-119:5:10
+  11 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Dumars] @122:5:13-128:5:19
+  12 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[address] @133:6:4-140:6:11
+  13 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=14:15,16:17,18:19,20:21, @150:7:8-283:13:0
+  14 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[lines] @150:7:8-155:7:13
+  15 SCALAR style=4 tag=[tag:yaml.org,2002:str] value=[458 Walkman Dr.\nSuite #292\n] @157:7:15-210:10:0
+  16 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[city] @218:10:8-222:10:12
+  17 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Royal Oak] @228:10:18-237:10:27
+  18 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[state] @246:11:8-251:11:13
+  19 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[MI] @256:11:18-258:11:20
+  20 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[postal] @267:12:8-273:12:14
+  21 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[48046] @277:12:18-282:12:23
+  22 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[ship-to] @283:13:0-290:13:7
+  23 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[product] @299:14:0-306:14:7
+  24 SEQ style=1 tag=[tag:yaml.org,2002:seq] items=25,34, @312:15:4-524:23:0
+  25 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=26:27,28:29,30:31,32:33, @314:15:6-419:19:4
+  26 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[sku] @314:15:6-317:15:9
+  27 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[BL394D] @328:15:20-334:15:26
+  28 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[quantity] @341:16:6-349:16:14
+  29 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[4] @355:16:20-356:16:21
+  30 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[description] @363:17:6-374:17:17
+  31 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Basketball] @377:17:20-387:17:30
+  32 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[price] @394:18:6-399:18:11
+  33 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[450.00] @408:18:20-414:18:26
+  34 MAP style=1 tag=[tag:yaml.org,2002:map] pairs=35:36,37:38,39:40,41:42, @421:19:6-524:23:0
+  35 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[sku] @421:19:6-424:19:9
+  36 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[BL4438H] @435:19:20-442:19:27
+  37 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[quantity] @449:20:6-457:20:14
+  38 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[1] @463:20:20-464:20:21
+  39 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[description] @471:21:6-482:21:17
+  40 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Super Hoop] @485:21:20-495:21:30
+  41 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[price] @502:22:6-507:22:11
+  42 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[2392.00] @516:22:20-523:22:27
+  43 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[tax] @524:23:0-527:23:3
+  44 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[251.42] @531:23:7-537:23:13
+  45 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[total] @538:24:0-543:24:5
+  46 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[4443.52] @545:24:7-552:24:14
+  47 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[comments] @553:25:0-561:25:8
+  48 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[Late afternoon is best. Backup contact is Nancy Billsmer @ 338-4338.] @567:26:4-643:28:24
+--- !<tag:clarkevans.com,2002:invoice>
+invoice: 34843
+date: 2001-01-23
+bill-to: &id001
+  given: Chris
+  family: Dumars
+  address:
+    lines: |
+      458 Walkman Dr.
+      Suite #292
+    city: Royal Oak
+    state: MI
+    postal: 48046
+ship-to: *id001
+product:
+- sku: BL394D
+  quantity: 4
+  description: Basketball
+  price: 450.00
+- sku: BL4438H
+  quantity: 1
+  description: Super Hoop
+  price: 2392.00
+tax: 251.42
+total: 4443.52
+comments: Late afternoon is best. Backup contact is Nancy Billsmer @ 338-4338.
+<<<
+END

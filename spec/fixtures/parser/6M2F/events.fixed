@@ -1,0 +1,10 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++MAP style=1 implicit=1 @0:0:0-0:0:0
+=VAL style=1 pi=1 qi=0 anchor=[a] value=[a] @2:0:2-6:0:6
+=VAL style=1 pi=1 qi=0 anchor=[b] value=[b] @9:1:2-13:1:6
+=VAL style=1 pi=1 qi=0 value=[] @14:2:0-14:2:0
+=ALI anchor=[a] @16:2:2-18:2:4
+-MAP @19:3:0-19:3:0
+-DOC implicit=1 @19:3:0-19:3:0
+-STR @19:3:0-19:3:0

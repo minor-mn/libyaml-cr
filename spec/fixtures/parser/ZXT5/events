@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=1 @0:0:0-0:0:0
++SEQ style=2 implicit=1 @0:0:0-1:0:1
+=VAL style=3 pi=0 qi=1 value=[key] @2:0:2-7:0:7
+ERROR type=4 problem=[did not find expected ',' or ']'] pmark=10:1:2 context=[while parsing a flow sequence] cmark=0:0:0

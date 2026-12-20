@@ -1,0 +1,5 @@
+DOC si=1 ei=1 @0:0:0-17:5:0
+  1 SCALAR style=5 tag=[tag:yaml.org,2002:str] value=[a\nb c d\n] @0:0:0-17:5:0
+"a\nb c\N d\n"
+<<<
+END

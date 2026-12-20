@@ -1,0 +1,5 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
+=VAL style=1 pi=1 qi=0 value=[plain\\value\\with\\backslashes] @4:1:0-32:1:28
+-DOC implicit=1 @33:2:0-33:2:0
+-STR @33:2:0-33:2:0

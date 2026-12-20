@@ -1,0 +1,5 @@
+DOC si=0 ei=1 @66:2:0-76:4:0
+  1 SCALAR style=3 tag=[tag:yaml.org,2002:str] value=[foo] @70:3:0-75:3:5
+--- "foo"
+<<<
+END

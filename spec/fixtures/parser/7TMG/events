@@ -1,0 +1,8 @@
++STR enc=1 @0:0:0-0:0:0
++DOC implicit=0 @0:0:0-3:0:3
++SEQ style=2 implicit=1 @4:1:0-5:1:1
+=VAL style=1 pi=1 qi=0 value=[word1] @6:1:2-11:1:7
+=VAL style=1 pi=1 qi=0 value=[word2] @24:3:2-29:3:7
+-SEQ @29:3:7-30:3:8
+-DOC implicit=1 @31:4:0-31:4:0
+-STR @31:4:0-31:4:0

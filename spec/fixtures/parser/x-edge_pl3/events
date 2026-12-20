@@ -1,0 +1,2 @@
++STR enc=1 @0:0:0-0:0:0
+ERROR type=3 problem=[found unexpected ':'] pmark=2:0:2 context=[while scanning a plain scalar] cmark=1:0:1

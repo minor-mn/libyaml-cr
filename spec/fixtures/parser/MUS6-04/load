@@ -1,0 +1,6 @@
+DOC si=0 ei=1 version=1.1 @0:0:0-25:2:0
+  1 SCALAR style=1 tag=[tag:yaml.org,2002:str] value=[] @25:2:0-25:2:0
+%YAML 1.1
+---
+<<<
+END
